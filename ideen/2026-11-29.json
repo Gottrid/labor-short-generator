@@ -1,0 +1,77 @@
+{
+  "datum": "2026-11-29",
+  "trend": "Zehn Tage nach dem Launch jagen Spieler Easter Eggs wie die Backrooms-Pille mit Ausdauer-Bonus und einen unsterblichen Fremden auf Key Lento, während die ersten Ranglisten der schnellsten Autos noch ganz ohne gemessene Werte auskommen.",
+  "ideen": [
+    {
+      "titel": "Macht dich die Backrooms-*Pille* wirklich ausdauernder?",
+      "warum": "PC Games berichtet über ein Backrooms-Easter-Egg mit Tattoo und Ausdauer-Bonus, den manche Spieler für dauerhaft halten.",
+      "aufbau": "Gemessen wird, wie viele Sekunden Jason vor und nach der Pille am Stück sprinten kann, und ob der Bonus nach einem Neustart noch da ist.",
+      "drehplan": [
+        "Vorher: auf gerader Straße 3 Sprints bis zur Erschöpfung filmen und mit Stoppuhr messen",
+        "Nördlich von Milport ins Lumox County fahren, östlich vom Lake Tallaloko den offenen Container an der Baustelle suchen und die Pille nehmen",
+        "Den kurzen Parcours bis zum Sprung nach unten aufnehmen",
+        "Nachher: dieselben 3 Sprints wiederholen, Spiel neu laden und noch einmal messen"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6: Rockstar hat die Backrooms im Spiel versteckt (PC Games)", "url": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Easter-Egg-Backrooms-Tattoo-Guide-Geheimnis-1561059/"}
+    },
+    {
+      "titel": "Lügt die *Tempo-Wertung* in GTA 6?",
+      "warum": "Neue Ranglisten der schnellsten Autos stützen sich nur auf die Speed-Wertung im Spiel, weil es laut HappyGamer noch keine gemessenen Höchstgeschwindigkeiten gibt.",
+      "aufbau": "Zwei Supersportwagen mit unterschiedlicher Wertung (Pegassi Vitello 8,2 und Pegassi Tempesta 7,6) fahren dieselbe Gerade, gemessen wird die Zeit in Sekunden über je 3 Läufe.",
+      "drehplan": [
+        "Pegassi Tempesta vor dem Eden Grove Hotel in Vice Beach holen",
+        "Pegassi Vitello über das Schlüssel-Klonen an der Villengarage am Flamingo Pinkway besorgen",
+        "Eine lange Gerade mit klarem Start- und Zielpunkt wählen und mit jedem Auto 3 Läufe aufnehmen",
+        "Zeiten mit Stoppuhr aus dem Clip auswerten und als Tabelle einblenden"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Fastest Cars: Top 7 Ranked by Speed and Where to Find Them (HappyGamer)", "url": "https://happygamer.com/gta-6-fastest-cars-185964"}
+    },
+    {
+      "titel": "Verfolgt dich dieser *Fremde* wirklich überallhin?",
+      "warum": "PC Games berichtet über einen angeblich unsterblichen Mann im blauen T-Shirt auf einem Steg im Süden von Key Lento, der Spielern nach dem Entdecken folgt.",
+      "aufbau": "Getestet wird, ob der Mann wirklich erscheint und wie weit und wie lange er dir folgt, gemessen in Minuten und Kartenabstand.",
+      "drehplan": [
+        "Zum Steg bei Donnie's Caravan im Süden von Key Lento fahren, den Turm hochklettern und den Hebel umlegen",
+        "Mit dem Zielfernrohr die Häuser absuchen, bis der Mann im blauen T-Shirt und weißen Shorts auftaucht",
+        "Wegfahren und alle 2 Minuten prüfen, ob er noch in der Nähe ist",
+        "Ergebnis zeigen: wie weit weg er dich noch gefunden hat, Stempel BESTÄTIGT oder WIDERLEGT"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6: Spieler entdecken einen unsterblichen NPC (PC Games)", "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Unsterblicher-NPC-Geheimnis-Easter-Egg-Guide-1560909/"}
+    },
+    {
+      "titel": "Lohnt sich der *Einbruch* auf dem Abschlepphof?",
+      "warum": "Laut HappyGamer kannst du ein abgeschlepptes Auto per Scooter-Bros-App liefern lassen oder es kostenlos vom Hof holen, dann aber mit Polizei im Nacken.",
+      "aufbau": "Beide Wege werden verglichen: Kosten in Dollar, Zeit bis das Auto wieder vor dir steht und wie viele Fahndungssterne der Einbruch bringt.",
+      "drehplan": [
+        "Ein Auto falsch parken und abschleppen lassen",
+        "Weg 1: Lieferung über die Scooter-Bros-App bestellen, Preis und Wartezeit aufnehmen",
+        "Spielstand laden, Weg 2: auf den Abschlepphof einbrechen und die Zeit bis zum Abschütteln der Polizei messen",
+        "Beide Ergebnisse nebeneinander einblenden"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6 Day 10 Live Updates: News, Fixes, Best Clips and Guides (HappyGamer)", "url": "https://happygamer.com/gta-6-day-10-live-updates-185950/"}
+    },
+    {
+      "titel": "Was verlierst du wirklich, wenn du *stirbst*?",
+      "warum": "Viele Einsteiger fragen gerade, was nach dem Ableben weg ist, und HappyGamer nennt Bargeld und Stash Bags als verloren, Bankguthaben und Waffen als sicher.",
+      "aufbau": "Vorher und nachher werden Bargeld, Bankstand, Stash Bag und Waffenslots verglichen, um die Liste zu bestätigen oder zu widerlegen.",
+      "drehplan": [
+        "Inventar, Bargeld und Bankstand in der App vorher abfilmen",
+        "Ein Missgeschick ohne drastische Szene herbeiführen, zum Beispiel einen Sturz von einer Klippe, und den Schnitt vor dem Aufprall setzen",
+        "Nach dem Wiedererwachen dieselben Bildschirme erneut abfilmen",
+        "Unterschiede als Liste mit Haken und Kreuzen einblenden"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "mittel",
+      "quelle": {"titel": "GTA 6 Day 10 Live Updates: News, Fixes, Best Clips and Guides (HappyGamer)", "url": "https://happygamer.com/gta-6-day-10-live-updates-185950/"}
+    }
+  ],
+  "sonntag": [0, 1]
+}
