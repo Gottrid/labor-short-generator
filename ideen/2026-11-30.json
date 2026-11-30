@@ -1,0 +1,77 @@
+{
+  "datum": "2026-11-30",
+  "trend": "Elf Tage nach dem Launch jagen Spieler Geister-Easter-Eggs wie La Llorona und das Vice-City-Portal, teilen einen rührenden Hunde-Clip und prüfen virale Mythen, während alle auf Patch 01.002.003 ohne bestätigten Termin warten.",
+  "ideen": [
+    {
+      "titel": "Erscheint nachts auf dieser Straße wirklich *La Llorona*?",
+      "warum": "Die neue Easter-Egg-Liste vom 28. November nennt La Llorona: allein, nachts zwischen 1 und 4 Uhr, nördlich von Bret's Killtelligence Provisions in Lummox County.",
+      "aufbau": "Die Straße fünfmal allein und fünfmal mit Partner im Auto abfahren und zählen, bei wie vielen Fahrten die Erscheinung auftaucht.",
+      "drehplan": [
+        "Zu Bret's Killtelligence Provisions in Lummox County fahren und bis 1 Uhr Spielzeit warten.",
+        "Allein die Straße nördlich davon fünfmal abfahren, jede Fahrt aufnehmen und Treffer notieren.",
+        "Mit Partner im Auto fünfmal dieselbe Strecke fahren als Gegenprobe.",
+        "Endstand einblenden und BESTÄTIGT oder WIDERLEGT stempeln."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Easter Eggs: Every Secret Players Have Found So Far (HappyGamer)", "url": "https://happygamer.com/gta-6-easter-eggs-every-secret-188002/"}
+    },
+    {
+      "titel": "Haben teure Autos in GTA 6 einen *Peilsender*?",
+      "warum": "Ein Mythen-Check vom 24. November sagt, fahrende Luxusautos in reichen Vierteln von Vice City hätten einen Tracker, dem die Polizei folgt.",
+      "aufbau": "Je drei Luxusautos und drei billige Autos aus dem Verkehr nehmen und mit der Stoppuhr messen, wie schnell die Polizei auftaucht.",
+      "drehplan": [
+        "In ein wohlhabendes Viertel von Vice City fahren und drei teure Autos samt Fahrer übernehmen.",
+        "Nach jeder Übernahme Stoppuhr starten und messen, bis die Polizei erscheint.",
+        "Dasselbe mit drei billigen Autos wiederholen.",
+        "Durchschnittszeiten vergleichen und stempeln."
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 myths debunked: six viral claims fact-checked (gta6.house)", "url": "https://gta6.house/guides/gta-6-myths-debunked"}
+    },
+    {
+      "titel": "Macht diese *Einstellung* dein Auto fast unzerstörbar?",
+      "warum": "Laut Polygon-Faktencheck stammen die viralen Clips abprallender Flugzeuge von Spielern mit aktivierter Option Reduced Vehicle Damage.",
+      "aufbau": "Dasselbe Auto bei gleicher Geschwindigkeit dreimal mit und dreimal ohne die Einstellung gegen eine Wand fahren und Schäden vergleichen.",
+      "drehplan": [
+        "Einstellung im Menü zeigen und ausschalten.",
+        "Mit konstantem Tempo dreimal gegen dieselbe Wand fahren und Schaden filmen.",
+        "Einstellung einschalten und die drei Crashs wiederholen.",
+        "Vorher-nachher nebeneinander zeigen und stempeln."
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {"titel": "The 6 Most Outrageous GTA 6 Myths, Debunked (GameWireDaily)", "url": "https://gamewiredaily.net/article/2026-11-24-the-6-most-outrageous-gta-6-myths-debunk"}
+    },
+    {
+      "titel": "Kannst du in GTA 6 wirklich *Hundekot* aufsammeln?",
+      "warum": "Zum viralen Hunde-Clip vom 29. November erinnert VGTimes an die Aussage von Rockstar-North-Chef Rob Nelson, man könne Hundekot mit dem Beutel des Besitzers aufsammeln oder den Beutel entreißen.",
+      "aufbau": "Fünf Hundebesitzer im Park suchen und zählen, wie oft die Interaktion mit dem Beutel angeboten wird und wie die NPCs reagieren.",
+      "drehplan": [
+        "In einen Park fahren und Spaziergänger mit Hund suchen.",
+        "Bei jedem Besitzer das Interaktionsmenü öffnen und Optionen filmen.",
+        "Fünf Versuche zählen: Aufsammeln möglich, Beutel weg, Reaktion des Besitzers.",
+        "Trefferquote einblenden und stempeln."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "Auch nach dem Tod noch der beste Freund des Menschen: GTA-6-Spieler entdecken Hund (VGTimes)", "url": "https://de.vgtimes.com/gaming-news/176119-auch-nach-dem-tod-noch-der-beste-freund-des-menschen-gta-6-spieler-entdecken-hund-der-den-krper-seines-besitzers-nicht-verlsst.html"}
+    },
+    {
+      "titel": "Was steckt wirklich in den gelben *Containern*?",
+      "warum": "Ein Guide vom 29. November erklärt, dass das Cut-Off Tool aus einer Story-Mission die gelben Scoop-Container öffnet.",
+      "aufbau": "Fünf gelbe Container aufbrechen und Inhalt sowie Zeit pro Container messen, um zu prüfen, ob sich die Suche lohnt.",
+      "drehplan": [
+        "Cut-Off Tool im Inventar zeigen.",
+        "Fünf gelbe Scoop-Container in der Nähe ansteuern und mit Stoppuhr öffnen.",
+        "Fundstücke jedes Containers kurz einblenden.",
+        "Ausbeute pro Minute ausrechnen und stempeln."
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "mittel",
+      "quelle": {"titel": "Gaming News on November 29, 2026: Every Story as It Happened (Gaming Route)", "url": "https://gamingroute.com/gaming-news-today-november-29-2026/"}
+    }
+  ],
+  "sonntag": [0, 1]
+}
