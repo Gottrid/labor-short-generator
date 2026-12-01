@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-01",
+  "trend": "Rockstars zweiter großer Patch 930.087.001 vom 30. November behebt rund 120 Fehler von Story-Blockern bis zu Fahndung, Stoßstangen und Stuntsprüngen, und viele Spieler trauern dem beliebten Ego-Perspektive-Trick nach, den der Patch offenbar entfernt hat.",
+  "ideen": [
+    {
+      "titel": "Funktioniert die *Ego-Perspektive* nach dem Patch noch?",
+      "warum": "Das Update vom 30. November behebt laut Patchnotes, dass man nach dem Handy in der Ego-Ansicht festhängt, und Spieler fragen sich, ob der beliebte Trick damit wirklich tot ist.",
+      "aufbau": "Der bekannte Handy-Trick wird nach dem Update zehnmal versucht und gezählt, wie oft die Kamera danach zu Fuß in der Ego-Ansicht bleibt und wie viele Sekunden sie hält.",
+      "drehplan": [
+        "Version des Spiels im Konsolenmenü abfilmen, damit 930.087.001 sichtbar ist",
+        "Im fahrenden Auto das Handy ziehen und Kreis bzw. B drücken, während die Kamera-Taste mehrfach gedrückt wird",
+        "Aussteigen, ein paar Schritte gehen und mit Stoppuhr festhalten, ob und wie lange die Ego-Ansicht bleibt",
+        "Zehn Versuche durchzählen und Ergebnis als Strichliste einblenden"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6’s new update fixes a first-person phone bug — and players are worried it affects their camera workaround", "url": "https://mixed-news.com/en/gta-6-nov30-update-first-person-phone-camera-workaround/"}
+    },
+    {
+      "titel": "Bekommst du ohne *Zeugen* jetzt keine Sterne mehr?",
+      "warum": "Laut Patchnotes vom 30. November gab es bisher Fahndungsstufen, obwohl keine Zeugen in der Nähe waren, und das soll jetzt behoben sein.",
+      "aufbau": "Dasselbe kleine Vergehen wird fünfmal an einem menschenleeren Ort und fünfmal vor Passanten begangen und gezählt, wie oft Fahndungssterne erscheinen.",
+      "drehplan": [
+        "Abgelegenen, leeren Ort suchen und mit einem Rundumschwenk zeigen, dass niemand da ist",
+        "Fünfmal ein geparktes Auto aufbrechen und jedes Mal das HUD auf Sterne prüfen",
+        "Dasselbe fünfmal an einer belebten Straße vor Passanten wiederholen",
+        "Ergebnis 0 bis 5 pro Ort als Tabelle einblenden"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "Grand Theft Auto 6 Title Update 930.087.001 patch notes", "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"}
+    },
+    {
+      "titel": "Wie viele Crashs hält eine *Stoßstange* jetzt aus?",
+      "warum": "Das neue Update behebt laut Patchnotes, dass Stoßstangen von Verkehrsautos zu leicht abfallen.",
+      "aufbau": "Mit demselben Auto wird immer im gleichen Tempo gegen eine Wand gefahren und gezählt, nach wie vielen Aufprallen die Stoßstange abfällt.",
+      "drehplan": [
+        "Ein Auto aus dem Verkehr nehmen und eine gerade Anfahrt auf eine Mauer wählen",
+        "Mit gleichbleibendem Tempo frontal gegen die Mauer fahren und nach jedem Aufprall kurz aussteigen und hinschauen",
+        "Aufpralle zählen, bis die Stoßstange abfällt",
+        "Test mit einem zweiten, anderen Auto wiederholen und beide Zahlen vergleichen"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6 has a new update which fixes around 120 bugs and other issues", "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/"}
+    },
+    {
+      "titel": "Löscht *Pay 'n' Spray* wirklich deine Fahndungssterne?",
+      "warum": "Das Update vom 30. November repariert Pay 'n' Sprays, die nicht verfügbar waren oder einen im Inneren aus dem Auto warfen.",
+      "aufbau": "Mit ein und zwei Fahndungssternen wird in eine Pay 'n' Spray gefahren und gemessen, ob die Sterne verschwinden, was es kostet und wie viele Sekunden es dauert.",
+      "drehplan": [
+        "Nächste Pay 'n' Spray auf der Karte markieren",
+        "Einen Stern holen, hineinfahren und mit Stoppuhr Zeit bis zur Ausfahrt sowie Kontostand vorher und nachher festhalten",
+        "Dasselbe mit zwei Sternen wiederholen",
+        "Prüfen, ob man im Inneren im Auto bleibt oder herausgeworfen wird"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA VI November 30 Patch: What Changed for NPCs, Wanted Levels, Activities and Visual Bugs?", "url": "https://jokingjoystick.com/news/gta-vi/gta-vi-november-30-patch-what-changed-for-npcs-wanted-levels-activities-and-visual-bugs/"}
+    },
+    {
+      "titel": "Zählen deine *Stuntsprünge* nach dem Patch endlich?",
+      "warum": "Laut Patchnotes wurden Stuntsprünge bisher falsch gewertet, sodass die Belohnung trotz aller Sprünge nicht freigeschaltet wurde.",
+      "aufbau": "Drei Stuntsprünge werden gefahren und nach jedem geprüft, ob der Zähler im Fortschrittsmenü des Handys um eins steigt.",
+      "drehplan": [
+        "Stuntsprung-Zähler im Fortschrittsmenü des Handys vorher abfilmen",
+        "Drei Stuntsprünge in der Nähe mit einem schnellen Auto anfahren und springen",
+        "Nach jedem Sprung das Fortschrittsmenü öffnen und den Zähler festhalten",
+        "Einmal absichtlich daneben landen und prüfen, ob der Sprung trotzdem zählt"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "mittel",
+      "quelle": {"titel": "Grand Theft Auto 6 Title Update 930.087.001 patch notes", "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"}
+    }
+  ],
+  "sonntag": [0, 2]
+}

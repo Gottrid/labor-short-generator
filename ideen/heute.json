@@ -1,77 +1,77 @@
 {
-  "datum": "2026-11-30",
-  "trend": "Elf Tage nach dem Launch jagen Spieler Geister-Easter-Eggs wie La Llorona und das Vice-City-Portal, teilen einen rührenden Hunde-Clip und prüfen virale Mythen, während alle auf Patch 01.002.003 ohne bestätigten Termin warten.",
+  "datum": "2026-12-01",
+  "trend": "Rockstars zweiter großer Patch 930.087.001 vom 30. November behebt rund 120 Fehler von Story-Blockern bis zu Fahndung, Stoßstangen und Stuntsprüngen, und viele Spieler trauern dem beliebten Ego-Perspektive-Trick nach, den der Patch offenbar entfernt hat.",
   "ideen": [
     {
-      "titel": "Erscheint nachts auf dieser Straße wirklich *La Llorona*?",
-      "warum": "Die neue Easter-Egg-Liste vom 28. November nennt La Llorona: allein, nachts zwischen 1 und 4 Uhr, nördlich von Bret's Killtelligence Provisions in Lummox County.",
-      "aufbau": "Die Straße fünfmal allein und fünfmal mit Partner im Auto abfahren und zählen, bei wie vielen Fahrten die Erscheinung auftaucht.",
+      "titel": "Funktioniert die *Ego-Perspektive* nach dem Patch noch?",
+      "warum": "Das Update vom 30. November behebt laut Patchnotes, dass man nach dem Handy in der Ego-Ansicht festhängt, und Spieler fragen sich, ob der beliebte Trick damit wirklich tot ist.",
+      "aufbau": "Der bekannte Handy-Trick wird nach dem Update zehnmal versucht und gezählt, wie oft die Kamera danach zu Fuß in der Ego-Ansicht bleibt und wie viele Sekunden sie hält.",
       "drehplan": [
-        "Zu Bret's Killtelligence Provisions in Lummox County fahren und bis 1 Uhr Spielzeit warten.",
-        "Allein die Straße nördlich davon fünfmal abfahren, jede Fahrt aufnehmen und Treffer notieren.",
-        "Mit Partner im Auto fünfmal dieselbe Strecke fahren als Gegenprobe.",
-        "Endstand einblenden und BESTÄTIGT oder WIDERLEGT stempeln."
+        "Version des Spiels im Konsolenmenü abfilmen, damit 930.087.001 sichtbar ist",
+        "Im fahrenden Auto das Handy ziehen und Kreis bzw. B drücken, während die Kamera-Taste mehrfach gedrückt wird",
+        "Aussteigen, ein paar Schritte gehen und mit Stoppuhr festhalten, ob und wie lange die Ego-Ansicht bleibt",
+        "Zehn Versuche durchzählen und Ergebnis als Strichliste einblenden"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6’s new update fixes a first-person phone bug — and players are worried it affects their camera workaround", "url": "https://mixed-news.com/en/gta-6-nov30-update-first-person-phone-camera-workaround/"}
+    },
+    {
+      "titel": "Bekommst du ohne *Zeugen* jetzt keine Sterne mehr?",
+      "warum": "Laut Patchnotes vom 30. November gab es bisher Fahndungsstufen, obwohl keine Zeugen in der Nähe waren, und das soll jetzt behoben sein.",
+      "aufbau": "Dasselbe kleine Vergehen wird fünfmal an einem menschenleeren Ort und fünfmal vor Passanten begangen und gezählt, wie oft Fahndungssterne erscheinen.",
+      "drehplan": [
+        "Abgelegenen, leeren Ort suchen und mit einem Rundumschwenk zeigen, dass niemand da ist",
+        "Fünfmal ein geparktes Auto aufbrechen und jedes Mal das HUD auf Sterne prüfen",
+        "Dasselbe fünfmal an einer belebten Straße vor Passanten wiederholen",
+        "Ergebnis 0 bis 5 pro Ort als Tabelle einblenden"
       ],
       "kategorie": "Mythen-Labor",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 Easter Eggs: Every Secret Players Have Found So Far (HappyGamer)", "url": "https://happygamer.com/gta-6-easter-eggs-every-secret-188002/"}
+      "potenzial": "hoch",
+      "quelle": {"titel": "Grand Theft Auto 6 Title Update 930.087.001 patch notes", "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"}
     },
     {
-      "titel": "Haben teure Autos in GTA 6 einen *Peilsender*?",
-      "warum": "Ein Mythen-Check vom 24. November sagt, fahrende Luxusautos in reichen Vierteln von Vice City hätten einen Tracker, dem die Polizei folgt.",
-      "aufbau": "Je drei Luxusautos und drei billige Autos aus dem Verkehr nehmen und mit der Stoppuhr messen, wie schnell die Polizei auftaucht.",
+      "titel": "Wie viele Crashs hält eine *Stoßstange* jetzt aus?",
+      "warum": "Das neue Update behebt laut Patchnotes, dass Stoßstangen von Verkehrsautos zu leicht abfallen.",
+      "aufbau": "Mit demselben Auto wird immer im gleichen Tempo gegen eine Wand gefahren und gezählt, nach wie vielen Aufprallen die Stoßstange abfällt.",
       "drehplan": [
-        "In ein wohlhabendes Viertel von Vice City fahren und drei teure Autos samt Fahrer übernehmen.",
-        "Nach jeder Übernahme Stoppuhr starten und messen, bis die Polizei erscheint.",
-        "Dasselbe mit drei billigen Autos wiederholen.",
-        "Durchschnittszeiten vergleichen und stempeln."
-      ],
-      "kategorie": "Systeme erklärt",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 myths debunked: six viral claims fact-checked (gta6.house)", "url": "https://gta6.house/guides/gta-6-myths-debunked"}
-    },
-    {
-      "titel": "Macht diese *Einstellung* dein Auto fast unzerstörbar?",
-      "warum": "Laut Polygon-Faktencheck stammen die viralen Clips abprallender Flugzeuge von Spielern mit aktivierter Option Reduced Vehicle Damage.",
-      "aufbau": "Dasselbe Auto bei gleicher Geschwindigkeit dreimal mit und dreimal ohne die Einstellung gegen eine Wand fahren und Schäden vergleichen.",
-      "drehplan": [
-        "Einstellung im Menü zeigen und ausschalten.",
-        "Mit konstantem Tempo dreimal gegen dieselbe Wand fahren und Schaden filmen.",
-        "Einstellung einschalten und die drei Crashs wiederholen.",
-        "Vorher-nachher nebeneinander zeigen und stempeln."
+        "Ein Auto aus dem Verkehr nehmen und eine gerade Anfahrt auf eine Mauer wählen",
+        "Mit gleichbleibendem Tempo frontal gegen die Mauer fahren und nach jedem Aufprall kurz aussteigen und hinschauen",
+        "Aufpralle zählen, bis die Stoßstange abfällt",
+        "Test mit einem zweiten, anderen Auto wiederholen und beide Zahlen vergleichen"
       ],
       "kategorie": "Härtetest",
       "potenzial": "hoch",
-      "quelle": {"titel": "The 6 Most Outrageous GTA 6 Myths, Debunked (GameWireDaily)", "url": "https://gamewiredaily.net/article/2026-11-24-the-6-most-outrageous-gta-6-myths-debunk"}
+      "quelle": {"titel": "GTA 6 has a new update which fixes around 120 bugs and other issues", "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/"}
     },
     {
-      "titel": "Kannst du in GTA 6 wirklich *Hundekot* aufsammeln?",
-      "warum": "Zum viralen Hunde-Clip vom 29. November erinnert VGTimes an die Aussage von Rockstar-North-Chef Rob Nelson, man könne Hundekot mit dem Beutel des Besitzers aufsammeln oder den Beutel entreißen.",
-      "aufbau": "Fünf Hundebesitzer im Park suchen und zählen, wie oft die Interaktion mit dem Beutel angeboten wird und wie die NPCs reagieren.",
+      "titel": "Löscht *Pay 'n' Spray* wirklich deine Fahndungssterne?",
+      "warum": "Das Update vom 30. November repariert Pay 'n' Sprays, die nicht verfügbar waren oder einen im Inneren aus dem Auto warfen.",
+      "aufbau": "Mit ein und zwei Fahndungssternen wird in eine Pay 'n' Spray gefahren und gemessen, ob die Sterne verschwinden, was es kostet und wie viele Sekunden es dauert.",
       "drehplan": [
-        "In einen Park fahren und Spaziergänger mit Hund suchen.",
-        "Bei jedem Besitzer das Interaktionsmenü öffnen und Optionen filmen.",
-        "Fünf Versuche zählen: Aufsammeln möglich, Beutel weg, Reaktion des Besitzers.",
-        "Trefferquote einblenden und stempeln."
+        "Nächste Pay 'n' Spray auf der Karte markieren",
+        "Einen Stern holen, hineinfahren und mit Stoppuhr Zeit bis zur Ausfahrt sowie Kontostand vorher und nachher festhalten",
+        "Dasselbe mit zwei Sternen wiederholen",
+        "Prüfen, ob man im Inneren im Auto bleibt oder herausgeworfen wird"
       ],
-      "kategorie": "Mythen-Labor",
+      "kategorie": "Systeme erklärt",
       "potenzial": "hoch",
-      "quelle": {"titel": "Auch nach dem Tod noch der beste Freund des Menschen: GTA-6-Spieler entdecken Hund (VGTimes)", "url": "https://de.vgtimes.com/gaming-news/176119-auch-nach-dem-tod-noch-der-beste-freund-des-menschen-gta-6-spieler-entdecken-hund-der-den-krper-seines-besitzers-nicht-verlsst.html"}
+      "quelle": {"titel": "GTA VI November 30 Patch: What Changed for NPCs, Wanted Levels, Activities and Visual Bugs?", "url": "https://jokingjoystick.com/news/gta-vi/gta-vi-november-30-patch-what-changed-for-npcs-wanted-levels-activities-and-visual-bugs/"}
     },
     {
-      "titel": "Was steckt wirklich in den gelben *Containern*?",
-      "warum": "Ein Guide vom 29. November erklärt, dass das Cut-Off Tool aus einer Story-Mission die gelben Scoop-Container öffnet.",
-      "aufbau": "Fünf gelbe Container aufbrechen und Inhalt sowie Zeit pro Container messen, um zu prüfen, ob sich die Suche lohnt.",
+      "titel": "Zählen deine *Stuntsprünge* nach dem Patch endlich?",
+      "warum": "Laut Patchnotes wurden Stuntsprünge bisher falsch gewertet, sodass die Belohnung trotz aller Sprünge nicht freigeschaltet wurde.",
+      "aufbau": "Drei Stuntsprünge werden gefahren und nach jedem geprüft, ob der Zähler im Fortschrittsmenü des Handys um eins steigt.",
       "drehplan": [
-        "Cut-Off Tool im Inventar zeigen.",
-        "Fünf gelbe Scoop-Container in der Nähe ansteuern und mit Stoppuhr öffnen.",
-        "Fundstücke jedes Containers kurz einblenden.",
-        "Ausbeute pro Minute ausrechnen und stempeln."
+        "Stuntsprung-Zähler im Fortschrittsmenü des Handys vorher abfilmen",
+        "Drei Stuntsprünge in der Nähe mit einem schnellen Auto anfahren und springen",
+        "Nach jedem Sprung das Fortschrittsmenü öffnen und den Zähler festhalten",
+        "Einmal absichtlich daneben landen und prüfen, ob der Sprung trotzdem zählt"
       ],
       "kategorie": "Spieler-Hilfe",
       "potenzial": "mittel",
-      "quelle": {"titel": "Gaming News on November 29, 2026: Every Story as It Happened (Gaming Route)", "url": "https://gamingroute.com/gaming-news-today-november-29-2026/"}
+      "quelle": {"titel": "Grand Theft Auto 6 Title Update 930.087.001 patch notes", "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"}
     }
   ],
-  "sonntag": [0, 1]
+  "sonntag": [0, 2]
 }
