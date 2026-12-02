@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-02",
+  "trend": "Keine 24 Stunden nachdem Rockstars Patch vom 30. November den beliebten Ego-Perspektive-Glitch entfernt hat, kursiert schon eine neue Methode, während die Community das Tallaloko-Rätsel um den Code 7304 löst und über das Verhalten von Tieren in Leonida diskutiert.",
+  "ideen": [
+    {
+      "titel": "Öffnet Code *7304* wirklich den geheimen Hüttenraum?",
+      "warum": "Seit dem 30. November verbreitet sich die Lösung des Tallaloko-Rätsels: Symbole an vier Orten ergeben den Code 7304 für einen verschlossenen Raum in der Evergreen Cabin.",
+      "aufbau": "Getestet wird, ob der Code ohne fotografierte E-Mails schon funktioniert, und gemessen werden Zeit bis zum geöffneten Raum und der Wert der Schmuck-Kassette (laut Quelle über 60.000 Dollar).",
+      "drehplan": [
+        "Zur Evergreen Cabin am Westufer des Lake Tallaloko fahren und Code 7304 eingeben, ohne vorher Fotos gemacht zu haben, Reaktion filmen.",
+        "Die E-Mail von Marcus Fielding im Hinterzimmer von Poppers Convenience (Watson Bay) und die von Zanda Burg in der BURG-Unterwasseranlage mit dem Handy fotografieren.",
+        "Zurück zur Hütte, Code erneut eingeben, Stoppuhr ab Ankunft laufen lassen.",
+        "Raum zeigen, Schmuck-Kassette öffnen, Wert notieren und das Tallaloko-Messer kurz einblenden."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {
+        "titel": "GTA VI Players Discover a Hidden Mystery Across Leonida, How To Access New Locations",
+        "url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
+      }
+    },
+    {
+      "titel": "Lenken *Leckerlis* Wachhunde in GTA 6 wirklich ab?",
+      "warum": "Am 1. Dezember berichtet Playfront, dass Spieler diskutieren, Wachhunde mit Leckerlis von der Tankstelle statt mit Waffen zu umgehen.",
+      "aufbau": "Getestet wird, ob es an der Tankstelle Leckerlis gibt und ob ein Wachhund damit länger ruhig bleibt, gemessen in Sekunden bis zum Bellen oder Angriff, mit und ohne Leckerli.",
+      "drehplan": [
+        "Im Tankstellen-Shop nach Hundeleckerlis suchen und das Kaufmenü filmen (gibt es keine, ist das Ergebnis schon WIDERLEGT).",
+        "Ein bewachtes Grundstück mit Wachhund ansteuern und ohne Leckerli langsam nähern, Sekunden bis zur Reaktion stoppen.",
+        "Nach Neuladen denselben Versuch mit Leckerli wiederholen und die Zeit vergleichen.",
+        "Zum Schluss Abstand zum Hund im Bild zeigen und Ergebnis stempeln."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "GTA 6: When animal NPCs suddenly react in a way that makes you brake voluntarily",
+        "url": "https://playfront.de/en/gta-6-wenn-tierische-npcs-ploetzlich-so-reagieren-dass-man-freiwillig-bremst/"
+      }
+    },
+    {
+      "titel": "Wie viele *Red-Dead*-Geheimnisse findest du in 30 Minuten?",
+      "warum": "Am 29. November entdeckten Spieler ein Undead-Nightmare-Gemälde in einer Garage auf den Rialto Islands, nach Red-Dead-Funden wie einem Buch und einem Cowboyhut.",
+      "aufbau": "Mit Stoppuhr wird geprüft, wie viele der drei gemeldeten Red-Dead-Anspielungen sich in 30 Minuten wirklich finden lassen und wie lange jede dauert.",
+      "drehplan": [
+        "Stoppuhr starten, zum nördlichsten Gebäude der Rialto Islands fahren und in der Garage das Gemälde mit der Jademaske filmen.",
+        "Zu Brian's Marina auf Key Lento fahren und das Buch über Rust McCreary lesen, Zwischenzeit notieren.",
+        "Zum Flohmarkt an der Orchard Avenue im Süden von Port Gellhorn fahren und den Cowboyhut auf dem Gitarrenkoffer suchen.",
+        "Gesamtzeit und Trefferquote (x von 3) einblenden."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "GTA 6 Players Discover Hidden Undead Nightmare Easter Egg",
+        "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
+      }
+    },
+    {
+      "titel": "Schaltet ein *Poster* wirklich einen Geheimsender frei?",
+      "warum": "Listen mit versteckten Mechaniken verbreiten, dass ein Poster-Scan mit der WAiNK-App im Club The Vault einen geheimen Radiosender freischaltet.",
+      "aufbau": "Getestet wird, ob der Sender nach dem Scan im Radio auftaucht, gemessen wird die Zeit vom Betreten des Clubs bis zum ersten Song.",
+      "drehplan": [
+        "Radioliste vor dem Test filmen, um zu zeigen, dass The Vault fehlt.",
+        "Im Club The Vault in Downtown Vice City das Poster an der Rückwand des Eingangsflurs mit R1/RB per WAiNK scannen, Stoppuhr läuft.",
+        "Ins Auto steigen, Radio durchschalten und den Sender The Vault suchen.",
+        "Ergebnis und gestoppte Zeit einblenden, Hinweis auf die vier weiteren Poster für The Sniper of La Perle als Zuschauerfrage."
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "mittel",
+      "quelle": {
+        "titel": "GTA 6 Hidden Features: 8 Secret Mechanics You Probably Missed",
+        "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+      }
+    },
+    {
+      "titel": "Hörst du mit *L3+R3* wirklich mehr von Leonida?",
+      "warum": "Dieselbe Liste versteckter Mechaniken nennt L3 plus R3 als Fokus auf Umgebungsgeräusche, sagt aber selbst, dass man es im Spiel prüfen sollte.",
+      "aufbau": "An drei Orten wird gezählt, wie viele unterscheidbare Geräusche mit und ohne L3+R3 zu hören sind.",
+      "drehplan": [
+        "Am Strand 15 Sekunden normal aufnehmen, dann 15 Sekunden mit gedrückten L3+R3, hörbare Geräusche zählen.",
+        "Dasselbe in einer belebten Straße in Vice City wiederholen.",
+        "Dasselbe im Sumpfgebiet wiederholen.",
+        "Ergebnis als Tabelle einblenden (ohne/mit Fokus pro Ort)."
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "mittel",
+      "quelle": {
+        "titel": "GTA 6 Hidden Features: 8 Secret Mechanics You Probably Missed",
+        "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+      }
+    }
+  ],
+  "sonntag": [
+    0,
+    2
+  ]
+}
