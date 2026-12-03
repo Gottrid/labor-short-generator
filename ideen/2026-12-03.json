@@ -1,0 +1,95 @@
+{
+  "datum": "2026-12-03",
+  "trend": "Zwei Wochen nach dem Launch rätseln Zehntausende auf r/GTA6, ob der dunkle Bildrand eine Müdigkeitsanzeige ist, während ein Ryan-Gosling-Fluchtclip mit über sieben Millionen Aufrufen kursiert und Spieler heimliche Änderungen im Patch vom 30. November finden, bevor der nächste womöglich am 7. Dezember kommt.",
+  "ideen": [
+    {
+      "titel": "Macht *Müdigkeit* in GTA 6 dein Bild dunkler?",
+      "warum": "Ein Reddit-Thread mit Zehntausenden Reaktionen behauptet, die Vignette am Bildrand zeige an, dass Jason oder Lucia Schlaf brauchen, andere halten sie für Tageszeit, Wetter oder einen Bug.",
+      "aufbau": "Gleiche Stelle, gleiche Kamera: Screenshots nach mehreren Spielstunden ohne Schlaf gegen Screenshots nach Schlafen und Duschen, verglichen wird die Dunkelheit der Bildränder.",
+      "drehplan": [
+        "Stell dich an einen markanten Ort, notiere die Spieluhrzeit und mach einen Screenshot.",
+        "Bleib ohne Schlaf aktiv und wiederhole den Screenshot am selben Ort alle drei Spielstunden.",
+        "Lass die Figur schlafen und duschen und mach den Vergleichs-Screenshot am selben Ort.",
+        "Leg die Bilder nebeneinander, bei Bedarf einmal mit HDR an und einmal aus."
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {
+        "titel": "GTA 6: Controversial graphics effect sparks debate among thousands of players",
+        "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"
+      }
+    },
+    {
+      "titel": "Passt Lucia mit Fahrrad in einen *Lastwagen*?",
+      "warum": "Ein r/GTA6-Clip, in dem Lucia per Fahrrad in einen parkenden Laster fährt und Jason mit ihr davonfährt, hat laut Notebookcheck über sieben Millionen Aufrufe auf X.",
+      "aufbau": "Getestet wird, ob das Einfahren mit dem Fahrrad in den Laderaum und der Wechsel zu Jason zuverlässig klappt, gemessen werden Fehlversuche und Sekunden bis zur Abfahrt.",
+      "drehplan": [
+        "Such einen parkenden Lastwagen mit offenem Laderaum und stell Lucia mit Fahrrad davor.",
+        "Fahr mit Lucia hinein, wechsle zu Jason, schließ die Türen und fahr los.",
+        "Zähle die Versuche bis zum Erfolg und stoppe die Zeit vom Losfahren mit dem Rad bis zur Abfahrt.",
+        "Filme jeden Fehlversuch für die Pannen-Montage."
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {
+        "titel": "GTA 6 player pulls off a getaway straight out of a Ryan Gosling movie",
+        "url": "https://www.notebookcheck.net/GTA-6-player-pulls-off-a-getaway-straight-out-of-a-Ryan-Gosling-movie.1463271.0.html"
+      }
+    },
+    {
+      "titel": "Findet dich die Polizei, wenn du dich *duckst*?",
+      "warum": "Eine Tippliste von Pure Xbox verbreitet, dass man sich im stehenden Auto per Knopfdruck vor der Polizei verstecken kann, solange sie nicht weiß, wer man ist.",
+      "aufbau": "Fünf Durchgänge mit Verstecken im stehenden Auto gegen fünf Durchgänge ohne Verstecken, gemessen werden die Sekunden bis der Fahndungsstern verschwindet.",
+      "drehplan": [
+        "Hol dir einen Fahndungsstern, fahr außer Sicht und halte an.",
+        "Drück B (Xbox) bzw. Kreis (PS5) zum Verstecken und stoppe die Zeit, bis der Stern weg ist.",
+        "Wiederhole fünfmal, dann fünf Kontrolldurchgänge im stehenden Auto ohne Verstecken.",
+        "Teste einmal, was passiert, wenn ein Streifenwagen dich gerade sieht."
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+        "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about"
+      }
+    },
+    {
+      "titel": "Wie lange bräuchte Jason für einen *Ironman*?",
+      "warum": "Ein Triathlet hat mit Jason einen virtuellen Ironman durch Leonida absolviert und laut eigener Statistik 12 Stunden 40 Minuten gebraucht.",
+      "aufbau": "Jason schwimmt, radelt und läuft je eine feste Strecke auf Zeit, daraus wird hochgerechnet, ob die 12:40 plausibel sind und ob die Ausdauer unterwegs nachlässt.",
+      "drehplan": [
+        "Spring vor Jasons Haus ins Wasser und stoppe die Zeit für eine feste Strecke, etwa bis zu einer Brücke.",
+        "Fahr dieselbe Art Strecke mit dem Fahrrad und stoppe die Zeit.",
+        "Lauf die Strecke zu Fuß und achte darauf, ob Jason langsamer wird.",
+        "Rechne die Zeiten auf die Ironman-Distanz hoch und vergleich sie mit den 12:40."
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "GTA 6 Spieler absolviert einen virtuellen Ironman und beschwert sich anschließend über fehlende Zuschauer",
+        "url": "https://www.playstationinfo.de/2026/12/01/gta-6-spieler-absolviert-einen-virtuellen-ironman-und-beschwert-sich-anschliessend-ueber-fehlende-zuschauer/"
+      }
+    },
+    {
+      "titel": "Was hat der letzte Patch *heimlich* geändert?",
+      "warum": "Spieler haben entdeckt, dass Update 1.003.000 ohne Erwähnung in den Patchnotes die Abklingzeit der Drohen-Aufforderung beim Ladenüberfall entfernt und den Zoom im Foto-Studio erweitert hat.",
+      "aufbau": "Gezählt wird, wie oft die Drohen-Aufforderung in zehn Sekunden auslösbar ist, und per Screenshot verglichen, wie nah das Foto-Studio jetzt an ein Objekt heranzoomt.",
+      "drehplan": [
+        "Starte einen Ladenüberfall und löse die Drohen-Aufforderung so schnell wie möglich hintereinander aus.",
+        "Zähle die Auslösungen in zehn Sekunden per Stoppuhr.",
+        "Öffne das Foto-Studio vor einem kleinen Objekt und zoome maximal heran.",
+        "Halte fest, ob die Spielfigur dabei aus dem Bild verschwindet."
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "mittel",
+      "quelle": {
+        "titel": "Players found GTA 6's 1.003.000 update removed the robbery Threaten cooldown and let Photo Studio zoom closer, neither in the patch notes",
+        "url": "https://maketecheasier.com/gta-6-patch-undocumented-changes/"
+      }
+    }
+  ],
+  "sonntag": [
+    0,
+    1
+  ]
+}

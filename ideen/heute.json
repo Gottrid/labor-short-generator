@@ -1,95 +1,95 @@
 {
-  "datum": "2026-12-02",
-  "trend": "Keine 24 Stunden nachdem Rockstars Patch vom 30. November den beliebten Ego-Perspektive-Glitch entfernt hat, kursiert schon eine neue Methode, während die Community das Tallaloko-Rätsel um den Code 7304 löst und über das Verhalten von Tieren in Leonida diskutiert.",
+  "datum": "2026-12-03",
+  "trend": "Zwei Wochen nach dem Launch rätseln Zehntausende auf r/GTA6, ob der dunkle Bildrand eine Müdigkeitsanzeige ist, während ein Ryan-Gosling-Fluchtclip mit über sieben Millionen Aufrufen kursiert und Spieler heimliche Änderungen im Patch vom 30. November finden, bevor der nächste womöglich am 7. Dezember kommt.",
   "ideen": [
     {
-      "titel": "Öffnet Code *7304* wirklich den geheimen Hüttenraum?",
-      "warum": "Seit dem 30. November verbreitet sich die Lösung des Tallaloko-Rätsels: Symbole an vier Orten ergeben den Code 7304 für einen verschlossenen Raum in der Evergreen Cabin.",
-      "aufbau": "Getestet wird, ob der Code ohne fotografierte E-Mails schon funktioniert, und gemessen werden Zeit bis zum geöffneten Raum und der Wert der Schmuck-Kassette (laut Quelle über 60.000 Dollar).",
+      "titel": "Macht *Müdigkeit* in GTA 6 dein Bild dunkler?",
+      "warum": "Ein Reddit-Thread mit Zehntausenden Reaktionen behauptet, die Vignette am Bildrand zeige an, dass Jason oder Lucia Schlaf brauchen, andere halten sie für Tageszeit, Wetter oder einen Bug.",
+      "aufbau": "Gleiche Stelle, gleiche Kamera: Screenshots nach mehreren Spielstunden ohne Schlaf gegen Screenshots nach Schlafen und Duschen, verglichen wird die Dunkelheit der Bildränder.",
       "drehplan": [
-        "Zur Evergreen Cabin am Westufer des Lake Tallaloko fahren und Code 7304 eingeben, ohne vorher Fotos gemacht zu haben, Reaktion filmen.",
-        "Die E-Mail von Marcus Fielding im Hinterzimmer von Poppers Convenience (Watson Bay) und die von Zanda Burg in der BURG-Unterwasseranlage mit dem Handy fotografieren.",
-        "Zurück zur Hütte, Code erneut eingeben, Stoppuhr ab Ankunft laufen lassen.",
-        "Raum zeigen, Schmuck-Kassette öffnen, Wert notieren und das Tallaloko-Messer kurz einblenden."
+        "Stell dich an einen markanten Ort, notiere die Spieluhrzeit und mach einen Screenshot.",
+        "Bleib ohne Schlaf aktiv und wiederhole den Screenshot am selben Ort alle drei Spielstunden.",
+        "Lass die Figur schlafen und duschen und mach den Vergleichs-Screenshot am selben Ort.",
+        "Leg die Bilder nebeneinander, bei Bedarf einmal mit HDR an und einmal aus."
       ],
       "kategorie": "Mythen-Labor",
       "potenzial": "sehr hoch",
       "quelle": {
-        "titel": "GTA VI Players Discover a Hidden Mystery Across Leonida, How To Access New Locations",
-        "url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
+        "titel": "GTA 6: Controversial graphics effect sparks debate among thousands of players",
+        "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"
       }
     },
     {
-      "titel": "Lenken *Leckerlis* Wachhunde in GTA 6 wirklich ab?",
-      "warum": "Am 1. Dezember berichtet Playfront, dass Spieler diskutieren, Wachhunde mit Leckerlis von der Tankstelle statt mit Waffen zu umgehen.",
-      "aufbau": "Getestet wird, ob es an der Tankstelle Leckerlis gibt und ob ein Wachhund damit länger ruhig bleibt, gemessen in Sekunden bis zum Bellen oder Angriff, mit und ohne Leckerli.",
+      "titel": "Passt Lucia mit Fahrrad in einen *Lastwagen*?",
+      "warum": "Ein r/GTA6-Clip, in dem Lucia per Fahrrad in einen parkenden Laster fährt und Jason mit ihr davonfährt, hat laut Notebookcheck über sieben Millionen Aufrufe auf X.",
+      "aufbau": "Getestet wird, ob das Einfahren mit dem Fahrrad in den Laderaum und der Wechsel zu Jason zuverlässig klappt, gemessen werden Fehlversuche und Sekunden bis zur Abfahrt.",
       "drehplan": [
-        "Im Tankstellen-Shop nach Hundeleckerlis suchen und das Kaufmenü filmen (gibt es keine, ist das Ergebnis schon WIDERLEGT).",
-        "Ein bewachtes Grundstück mit Wachhund ansteuern und ohne Leckerli langsam nähern, Sekunden bis zur Reaktion stoppen.",
-        "Nach Neuladen denselben Versuch mit Leckerli wiederholen und die Zeit vergleichen.",
-        "Zum Schluss Abstand zum Hund im Bild zeigen und Ergebnis stempeln."
+        "Such einen parkenden Lastwagen mit offenem Laderaum und stell Lucia mit Fahrrad davor.",
+        "Fahr mit Lucia hinein, wechsle zu Jason, schließ die Türen und fahr los.",
+        "Zähle die Versuche bis zum Erfolg und stoppe die Zeit vom Losfahren mit dem Rad bis zur Abfahrt.",
+        "Filme jeden Fehlversuch für die Pannen-Montage."
       ],
-      "kategorie": "Mythen-Labor",
-      "potenzial": "hoch",
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
       "quelle": {
-        "titel": "GTA 6: When animal NPCs suddenly react in a way that makes you brake voluntarily",
-        "url": "https://playfront.de/en/gta-6-wenn-tierische-npcs-ploetzlich-so-reagieren-dass-man-freiwillig-bremst/"
+        "titel": "GTA 6 player pulls off a getaway straight out of a Ryan Gosling movie",
+        "url": "https://www.notebookcheck.net/GTA-6-player-pulls-off-a-getaway-straight-out-of-a-Ryan-Gosling-movie.1463271.0.html"
       }
     },
     {
-      "titel": "Wie viele *Red-Dead*-Geheimnisse findest du in 30 Minuten?",
-      "warum": "Am 29. November entdeckten Spieler ein Undead-Nightmare-Gemälde in einer Garage auf den Rialto Islands, nach Red-Dead-Funden wie einem Buch und einem Cowboyhut.",
-      "aufbau": "Mit Stoppuhr wird geprüft, wie viele der drei gemeldeten Red-Dead-Anspielungen sich in 30 Minuten wirklich finden lassen und wie lange jede dauert.",
+      "titel": "Findet dich die Polizei, wenn du dich *duckst*?",
+      "warum": "Eine Tippliste von Pure Xbox verbreitet, dass man sich im stehenden Auto per Knopfdruck vor der Polizei verstecken kann, solange sie nicht weiß, wer man ist.",
+      "aufbau": "Fünf Durchgänge mit Verstecken im stehenden Auto gegen fünf Durchgänge ohne Verstecken, gemessen werden die Sekunden bis der Fahndungsstern verschwindet.",
       "drehplan": [
-        "Stoppuhr starten, zum nördlichsten Gebäude der Rialto Islands fahren und in der Garage das Gemälde mit der Jademaske filmen.",
-        "Zu Brian's Marina auf Key Lento fahren und das Buch über Rust McCreary lesen, Zwischenzeit notieren.",
-        "Zum Flohmarkt an der Orchard Avenue im Süden von Port Gellhorn fahren und den Cowboyhut auf dem Gitarrenkoffer suchen.",
-        "Gesamtzeit und Trefferquote (x von 3) einblenden."
-      ],
-      "kategorie": "Mythen-Labor",
-      "potenzial": "hoch",
-      "quelle": {
-        "titel": "GTA 6 Players Discover Hidden Undead Nightmare Easter Egg",
-        "url": "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/"
-      }
-    },
-    {
-      "titel": "Schaltet ein *Poster* wirklich einen Geheimsender frei?",
-      "warum": "Listen mit versteckten Mechaniken verbreiten, dass ein Poster-Scan mit der WAiNK-App im Club The Vault einen geheimen Radiosender freischaltet.",
-      "aufbau": "Getestet wird, ob der Sender nach dem Scan im Radio auftaucht, gemessen wird die Zeit vom Betreten des Clubs bis zum ersten Song.",
-      "drehplan": [
-        "Radioliste vor dem Test filmen, um zu zeigen, dass The Vault fehlt.",
-        "Im Club The Vault in Downtown Vice City das Poster an der Rückwand des Eingangsflurs mit R1/RB per WAiNK scannen, Stoppuhr läuft.",
-        "Ins Auto steigen, Radio durchschalten und den Sender The Vault suchen.",
-        "Ergebnis und gestoppte Zeit einblenden, Hinweis auf die vier weiteren Poster für The Sniper of La Perle als Zuschauerfrage."
+        "Hol dir einen Fahndungsstern, fahr außer Sicht und halte an.",
+        "Drück B (Xbox) bzw. Kreis (PS5) zum Verstecken und stoppe die Zeit, bis der Stern weg ist.",
+        "Wiederhole fünfmal, dann fünf Kontrolldurchgänge im stehenden Auto ohne Verstecken.",
+        "Teste einmal, was passiert, wenn ein Streifenwagen dich gerade sieht."
       ],
       "kategorie": "Spieler-Hilfe",
-      "potenzial": "mittel",
+      "potenzial": "hoch",
       "quelle": {
-        "titel": "GTA 6 Hidden Features: 8 Secret Mechanics You Probably Missed",
-        "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+        "titel": "12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+        "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about"
       }
     },
     {
-      "titel": "Hörst du mit *L3+R3* wirklich mehr von Leonida?",
-      "warum": "Dieselbe Liste versteckter Mechaniken nennt L3 plus R3 als Fokus auf Umgebungsgeräusche, sagt aber selbst, dass man es im Spiel prüfen sollte.",
-      "aufbau": "An drei Orten wird gezählt, wie viele unterscheidbare Geräusche mit und ohne L3+R3 zu hören sind.",
+      "titel": "Wie lange bräuchte Jason für einen *Ironman*?",
+      "warum": "Ein Triathlet hat mit Jason einen virtuellen Ironman durch Leonida absolviert und laut eigener Statistik 12 Stunden 40 Minuten gebraucht.",
+      "aufbau": "Jason schwimmt, radelt und läuft je eine feste Strecke auf Zeit, daraus wird hochgerechnet, ob die 12:40 plausibel sind und ob die Ausdauer unterwegs nachlässt.",
       "drehplan": [
-        "Am Strand 15 Sekunden normal aufnehmen, dann 15 Sekunden mit gedrückten L3+R3, hörbare Geräusche zählen.",
-        "Dasselbe in einer belebten Straße in Vice City wiederholen.",
-        "Dasselbe im Sumpfgebiet wiederholen.",
-        "Ergebnis als Tabelle einblenden (ohne/mit Fokus pro Ort)."
+        "Spring vor Jasons Haus ins Wasser und stoppe die Zeit für eine feste Strecke, etwa bis zu einer Brücke.",
+        "Fahr dieselbe Art Strecke mit dem Fahrrad und stoppe die Zeit.",
+        "Lauf die Strecke zu Fuß und achte darauf, ob Jason langsamer wird.",
+        "Rechne die Zeiten auf die Ironman-Distanz hoch und vergleich sie mit den 12:40."
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "GTA 6 Spieler absolviert einen virtuellen Ironman und beschwert sich anschließend über fehlende Zuschauer",
+        "url": "https://www.playstationinfo.de/2026/12/01/gta-6-spieler-absolviert-einen-virtuellen-ironman-und-beschwert-sich-anschliessend-ueber-fehlende-zuschauer/"
+      }
+    },
+    {
+      "titel": "Was hat der letzte Patch *heimlich* geändert?",
+      "warum": "Spieler haben entdeckt, dass Update 1.003.000 ohne Erwähnung in den Patchnotes die Abklingzeit der Drohen-Aufforderung beim Ladenüberfall entfernt und den Zoom im Foto-Studio erweitert hat.",
+      "aufbau": "Gezählt wird, wie oft die Drohen-Aufforderung in zehn Sekunden auslösbar ist, und per Screenshot verglichen, wie nah das Foto-Studio jetzt an ein Objekt heranzoomt.",
+      "drehplan": [
+        "Starte einen Ladenüberfall und löse die Drohen-Aufforderung so schnell wie möglich hintereinander aus.",
+        "Zähle die Auslösungen in zehn Sekunden per Stoppuhr.",
+        "Öffne das Foto-Studio vor einem kleinen Objekt und zoome maximal heran.",
+        "Halte fest, ob die Spielfigur dabei aus dem Bild verschwindet."
       ],
       "kategorie": "Systeme erklärt",
       "potenzial": "mittel",
       "quelle": {
-        "titel": "GTA 6 Hidden Features: 8 Secret Mechanics You Probably Missed",
-        "url": "https://everythingedinburgh.com/games/gaming/gta-6-hidden-features/"
+        "titel": "Players found GTA 6's 1.003.000 update removed the robbery Threaten cooldown and let Photo Studio zoom closer, neither in the patch notes",
+        "url": "https://maketecheasier.com/gta-6-patch-undocumented-changes/"
       }
     }
   ],
   "sonntag": [
     0,
-    2
+    1
   ]
 }
