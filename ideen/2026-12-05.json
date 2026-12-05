@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-05",
+  "trend": "Kurz vor dem erwarteten Patch am 7. Dezember feiern Spieler einen BMX-Flug-Glitch mit einem Helikopter und einen gekaperten Lastkahn als schwimmenden Parkplatz, während die Community streitet, ob die Rennen in GTA 6 heimlich die Führenden ausbremsen.",
+  "ideen": [
+    {
+      "titel": "Kann dein *BMX* in GTA 6 wirklich fliegen?",
+      "warum": "Seit dem 4. Dezember geht ein Glitch viral, bei dem Jason mit dem BMX auf die Kufen eines Sea-Sparrow-Helikopters fährt, Lucia hochfliegt und Jason nach dem Zurückwechseln im Wheelie durch die Luft fällt.",
+      "aufbau": "Getestet wird, ob der Charakterwechsel-Trick im Einzelspieler zuverlässig klappt, gemessen werden die Fehlversuche bis zum ersten Flug und die Sekunden, die Jason mit dem BMX in der Luft bleibt.",
+      "drehplan": [
+        "Mit Jason ein BMX an der Hamlet-BMX-Strecke holen und zum Sea Sparrow an der Drohnenrennen-Strecke fahren",
+        "Mit dem BMX auf die Kufen des Helikopters fahren und zu Lucia wechseln",
+        "Mit Lucia hoch steigen, zurück zu Jason wechseln und den Fall mit Stoppuhr aufnehmen",
+        "Fünf Versuche filmen und Fehlversuche mitzählen"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Players Find GTA 6 Glitch to Fly a BMX", "url": "https://wisevoter.com/world/2026/12/04/gta-6-glitch-fly-bmx"}
+    },
+    {
+      "titel": "Wie viele Autos trägt ein gekaperter *Lastkahn*?",
+      "warum": "Ein Spieler hat am 4. Dezember einen gekaperten Lastkahn mit gestapelten Autos zur schwimmenden Garage für Fahrten quer durch Leonida gemacht.",
+      "aufbau": "Nacheinander werden Autos auf das Deck eines Lastkahns gefahren und gezählt, wie viele draufpassen und wie viele bei einer Fahrt von einer Minute ins Wasser rutschen.",
+      "drehplan": [
+        "Einen Lastkahn an der Küste suchen und Startposition auf dem Deck filmen",
+        "Autos aus dem Verkehr nacheinander aufs Deck fahren, nach jedem Auto die Zahl einblenden",
+        "Mit dem Lastkahn eine Minute fahren und mitzählen, welche Autos herunterfallen",
+        "Endstand von oben oder vom Ufer aus aufnehmen"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Player Turns a Hijacked Barge Into a Floating Parking Lot", "url": "https://vgtimes.com/gaming-news/176774-gta-6-player-turns-a-hijacked-barge-into-a-floating-parking-lot.html"}
+    },
+    {
+      "titel": "Gewinnst du *Rennen* in GTA 6 langsam leichter?",
+      "warum": "Spieler berichten seit dem 3. Dezember, dass Gegner bei Führung selbst ein voll getuntes Auto einholen und bei Rückstand nachlassen, weshalb langsames Fahren Rennen leichter machen soll.",
+      "aufbau": "Dasselbe Straßenrennen wird dreimal mit Vollgas und dreimal mit bewusst zurückhaltender Fahrt bis kurz vor dem Ziel gefahren, gemessen werden Endplatzierung und Abstand der Gegner bei Rennhälfte und im Ziel.",
+      "drehplan": [
+        "Ein kurzes Straßenrennen auswählen und immer dasselbe Auto nehmen",
+        "Drei Läufe mit Vollgas aufnehmen und bei Rennhälfte den Abstand zum Zweiten festhalten",
+        "Drei Läufe zurückhaltend fahren und erst auf der letzten Geraden Vollgas geben",
+        "Platzierungen beider Varianten als Tabelle gegenüberstellen"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "Slow and Steady Wins the Race: GTA 6 Players Found a Way to Beat Its 'Unfair' Races", "url": "https://vgtimes.com/gaming-news/176579-gta-6-players-say-slow-driving-makes-races-easier-to-win.html"}
+    },
+    {
+      "titel": "Wie viele *Gebäude* kannst du wirklich betreten?",
+      "warum": "Rockstar-Entwickler Rob Nelson spricht laut Bericht vom 3. Dezember von über 1.000 begehbaren Gebäuden in GTA 6.",
+      "aufbau": "Auf einem festen Straßenzug in Vice City wird jede Tür ausprobiert und gezählt, wie viele Gebäude von wie vielen insgesamt wirklich betretbar sind.",
+      "drehplan": [
+        "Einen Straßenzug mit etwa zehn Gebäuden wählen und von oben oder aus dem Auto zeigen",
+        "Jede Eingangstür ablaufen und Interaktion versuchen",
+        "Begehbare Gebäude mit einem kurzen Blick ins Innere aufnehmen, Zähler einblenden",
+        "Ergebnis als Prozentwert festhalten"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6 Has More Than 33,000 NPCs, Over 1,000 Enterable Buildings, and More Than 100 Bars, Rockstar Says", "url": "https://vgtimes.com/gaming-news/176646-gta-6-has-more-than-33000-npcs-over-1000-enterable-buildings-and-more-than-100-bars-rockstar-says.html"}
+    },
+    {
+      "titel": "Spart dir laufender *Motor* bei der Flucht Zeit?",
+      "warum": "Laut GamesRadar-Liste vom 1. Dezember lässt doppeltes Tippen auf Dreieck oder Y beim Aussteigen den Motor laufen, was einen schnelleren Start ermöglichen soll.",
+      "aufbau": "Fünfmal normal und fünfmal mit Doppeltipp aussteigen, wieder einsteigen und mit der Stoppuhr die Sekunden bis zur Anfahrt messen.",
+      "drehplan": [
+        "Ein Auto an einer ruhigen Straße parken und eine Markierung zum Losfahren festlegen",
+        "Fünfmal normal aussteigen, einsteigen und die Zeit bis zur Markierung stoppen",
+        "Fünfmal mit Doppeltipp auf Dreieck oder Y aussteigen und gleich messen",
+        "Durchschnittszeiten nebeneinander einblenden"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "mittel",
+      "quelle": {"titel": "15 things GTA 6 doesn't tell you can do with your car", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"}
+    }
+  ],
+  "sonntag": [0, 2]
+}

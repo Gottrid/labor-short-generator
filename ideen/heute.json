@@ -1,76 +1,76 @@
 {
-  "datum": "2026-12-04",
-  "trend": "Kurz vor dem erwarteten Patch am 7. Dezember probieren Spieler das frisch entdeckte Baum-Easter-Egg „Old Goliath“ für Jason und Lucia aus, feiern einen Schleich-Clip im Militär-Hangar mit über 31 Millionen Aufrufen und rätseln, ob Rockstar per Radiowerbung und Lichterketten heimlich Feiertagsinhalte einstreut.",
+  "datum": "2026-12-05",
+  "trend": "Kurz vor dem erwarteten Patch am 7. Dezember feiern Spieler einen BMX-Flug-Glitch mit einem Helikopter und einen gekaperten Lastkahn als schwimmenden Parkplatz, während die Community streitet, ob die Rennen in GTA 6 heimlich die Führenden ausbremsen.",
   "ideen": [
     {
-      "titel": "Rettet ein *Baum* wirklich Jasons und Lucias Beziehung?",
-      "warum": "Seit dem 2. Dezember geht ein Clip herum, laut dem J+L in den Baum „Old Goliath“ in Ambrosia geritzt die Beziehungsanzeige erhöht, bestätigt ist das nur durch Spieler.",
-      "aufbau": "Getestet wird, ob die Beziehungsanzeige nach dem Ritzen steigt und ob ein zweiter Versuch noch etwas bringt.",
+      "titel": "Kann dein *BMX* in GTA 6 wirklich fliegen?",
+      "warum": "Seit dem 4. Dezember geht ein Glitch viral, bei dem Jason mit dem BMX auf die Kufen eines Sea-Sparrow-Helikopters fährt, Lucia hochfliegt und Jason nach dem Zurückwechseln im Wheelie durch die Luft fällt.",
+      "aufbau": "Getestet wird, ob der Charakterwechsel-Trick im Einzelspieler zuverlässig klappt, gemessen werden die Fehlversuche bis zum ersten Flug und die Sekunden, die Jason mit dem BMX in der Luft bleibt.",
       "drehplan": [
-        "Spiel speichern und die Beziehungsanzeige vorher abfilmen.",
-        "Zum großen Baum im Nordwesten von Ambrosia (Kelly County) neben Waffenladen und Tankstelle fahren, dort bei Bedarf ein Messer kaufen.",
-        "Mit Jason und Lucia an den Stamm gehen, Dreieck drücken und die Szene komplett aufnehmen.",
-        "Beziehungsanzeige danach abfilmen und einen zweiten Versuch am Baum testen."
+        "Mit Jason ein BMX an der Hamlet-BMX-Strecke holen und zum Sea Sparrow an der Drohnenrennen-Strecke fahren",
+        "Mit dem BMX auf die Kufen des Helikopters fahren und zu Lucia wechseln",
+        "Mit Lucia hoch steigen, zurück zu Jason wechseln und den Fall mit Stoppuhr aufnehmen",
+        "Fünf Versuche filmen und Fehlversuche mitzählen"
       ],
-      "kategorie": "Mythen-Labor",
+      "kategorie": "Physik am Limit",
       "potenzial": "sehr hoch",
-      "quelle": {"titel": "Wild GTA 6 Easter Egg Gives Jason & Lucia a Massive Relationship Boost", "url": "https://www.playstationlifestyle.net/2026/12/03/gta-6-old-goliath-relationship-boost-easter-egg"}
+      "quelle": {"titel": "Players Find GTA 6 Glitch to Fly a BMX", "url": "https://wisevoter.com/world/2026/12/04/gta-6-glitch-fly-bmx"}
     },
     {
-      "titel": "Kommst du *unentdeckt* durch einen Militär-Hangar?",
-      "warum": "Ein Clip, in dem Jason allein durch einen Hangar einer Militärbasis schleicht, hat auf X über 31 Millionen Aufrufe.",
-      "aufbau": "Gemessen werden Versuche bis zum ersten kompletten Durchgang ohne Alarm und die Sekunden bis zur Entdeckung, ganz ohne Waffeneinsatz.",
+      "titel": "Wie viele Autos trägt ein gekaperter *Lastkahn*?",
+      "warum": "Ein Spieler hat am 4. Dezember einen gekaperten Lastkahn mit gestapelten Autos zur schwimmenden Garage für Fahrten quer durch Leonida gemacht.",
+      "aufbau": "Nacheinander werden Autos auf das Deck eines Lastkahns gefahren und gezählt, wie viele draufpassen und wie viele bei einer Fahrt von einer Minute ins Wasser rutschen.",
       "drehplan": [
-        "Eine Militärbasis auf der Karte suchen und als Jason nachts zum Zaun fahren.",
-        "Geduckt in den Hangar schleichen und bei jedem Versuch die Zeit bis zur Entdeckung stoppen.",
-        "Versuche mitzählen und den besten Durchgang komplett aufnehmen.",
-        "Zum Schluss den Weg auf der Karte zeigen, den du genommen hast."
+        "Einen Lastkahn an der Küste suchen und Startposition auf dem Deck filmen",
+        "Autos aus dem Verkehr nacheinander aufs Deck fahren, nach jedem Auto die Zahl einblenden",
+        "Mit dem Lastkahn eine Minute fahren und mitzählen, welche Autos herunterfallen",
+        "Endstand von oben oder vom Ufer aus aufnehmen"
       ],
       "kategorie": "Härtetest",
       "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 Stealth Raid Video Hits 31 Million Views, With Fans Joking About a Ban", "url": "https://de.vgtimes.com/news/176354-gta-6-stealth-raid-video-hits-31-million-views-with-fans-joking-about-a-ban.html"}
+      "quelle": {"titel": "GTA 6 Player Turns a Hijacked Barge Into a Floating Parking Lot", "url": "https://vgtimes.com/gaming-news/176774-gta-6-player-turns-a-hijacked-barge-into-a-floating-parking-lot.html"}
     },
     {
-      "titel": "Feiert Leonida schon heimlich *Weihnachten*?",
-      "warum": "Spieler haben eine Thanksgiving-Werbung auf WKTT Radio entdeckt, und Kommentare berichten von Häusern mit Lichterketten, Rockstar hat dazu nichts bestätigt.",
-      "aufbau": "Gezählt werden Feiertags-Werbespots in 15 Minuten WKTT Radio und geschmückte Häuser auf einer festen Runde durch ein Wohnviertel.",
+      "titel": "Gewinnst du *Rennen* in GTA 6 langsam leichter?",
+      "warum": "Spieler berichten seit dem 3. Dezember, dass Gegner bei Führung selbst ein voll getuntes Auto einholen und bei Rückstand nachlassen, weshalb langsames Fahren Rennen leichter machen soll.",
+      "aufbau": "Dasselbe Straßenrennen wird dreimal mit Vollgas und dreimal mit bewusst zurückhaltender Fahrt bis kurz vor dem Ziel gefahren, gemessen werden Endplatzierung und Abstand der Gegner bei Rennhälfte und im Ziel.",
       "drehplan": [
-        "Im Auto WKTT Radio einschalten, 15 Minuten fahren und jede Feiertags-Werbung mitzählen.",
-        "Nachts eine feste Runde durch ein Wohnviertel fahren und Häuser mit Lichterketten zählen.",
-        "Die besten geschmückten Häuser aus der Nähe filmen.",
-        "Ergebnis vor einem geschmückten Haus aufnehmen und Datum des Tests einblenden."
+        "Ein kurzes Straßenrennen auswählen und immer dasselbe Auto nehmen",
+        "Drei Läufe mit Vollgas aufnehmen und bei Rennhälfte den Abstand zum Zweiten festhalten",
+        "Drei Läufe zurückhaltend fahren und erst auf der letzten Geraden Vollgas geben",
+        "Platzierungen beider Varianten als Tabelle gegenüberstellen"
       ],
       "kategorie": "Mythen-Labor",
       "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content", "url": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content"}
+      "quelle": {"titel": "Slow and Steady Wins the Race: GTA 6 Players Found a Way to Beat Its 'Unfair' Races", "url": "https://vgtimes.com/gaming-news/176579-gta-6-players-say-slow-driving-makes-races-easier-to-win.html"}
     },
     {
-      "titel": "Lässt Rockstar den Verkehr *absichtlich* crashen?",
-      "warum": "Ein viraler Reddit-Clip mit ausscherendem Lkw-Anhänger hat die unbewiesene Theorie neu entfacht, dass der Verkehr bei hohem Tempo absichtlich Unfälle baut, damit die Welt nachladen kann.",
-      "aufbau": "Gezählt werden Zwischenfälle mit Fahrzeugen, die auf derselben Highway-Strecke in deine Spur ziehen, je fünf Fahrten mit Vollgas und mit langsamem Tempo.",
+      "titel": "Wie viele *Gebäude* kannst du wirklich betreten?",
+      "warum": "Rockstar-Entwickler Rob Nelson spricht laut Bericht vom 3. Dezember von über 1.000 begehbaren Gebäuden in GTA 6.",
+      "aufbau": "Auf einem festen Straßenzug in Vice City wird jede Tür ausprobiert und gezählt, wie viele Gebäude von wie vielen insgesamt wirklich betretbar sind.",
       "drehplan": [
-        "Eine feste Highway-Strecke mit Start- und Zielpunkt wählen.",
-        "Fünf Fahrten mit Vollgas aufnehmen und jedes Fahrzeug zählen, das in deine Spur zieht.",
-        "Fünf Fahrten auf derselben Strecke langsam fahren und genauso zählen.",
-        "Beide Zahlen vergleichen und den wildesten Zwischenfall als Hook nutzen."
+        "Einen Straßenzug mit etwa zehn Gebäuden wählen und von oben oder aus dem Auto zeigen",
+        "Jede Eingangstür ablaufen und Interaktion versuchen",
+        "Begehbare Gebäude mit einem kurzen Blick ins Innere aufnehmen, Zähler einblenden",
+        "Ergebnis als Prozentwert festhalten"
       ],
       "kategorie": "Systeme erklärt",
       "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6: Virales Video befeuert alte Rockstar-Theorie", "url": "https://www.notebookcheck.com/GTA-6-Virales-Video-befeuert-alte-Rockstar-Theorie.1461508.0.html"}
+      "quelle": {"titel": "GTA 6 Has More Than 33,000 NPCs, Over 1,000 Enterable Buildings, and More Than 100 Bars, Rockstar Says", "url": "https://vgtimes.com/gaming-news/176646-gta-6-has-more-than-33000-npcs-over-1000-enterable-buildings-and-more-than-100-bars-rockstar-says.html"}
     },
     {
-      "titel": "Findest du dein Ziel per *Index* wirklich schneller?",
-      "warum": "Neue Guides vom 3. Dezember erklären den Index auf der Karte, mit dem man das nächste Ziel und einen Wegpunkt setzt, weil viele Einsteiger ihre Mission nicht finden.",
-      "aufbau": "Gestoppt wird die Zeit bis zum gesetzten Wegpunkt über den Index, per Hand auf der Karte und per Schnellnavigation (Steuerkreuz unten halten).",
+      "titel": "Spart dir laufender *Motor* bei der Flucht Zeit?",
+      "warum": "Laut GamesRadar-Liste vom 1. Dezember lässt doppeltes Tippen auf Dreieck oder Y beim Aussteigen den Motor laufen, was einen schnelleren Start ermöglichen soll.",
+      "aufbau": "Fünfmal normal und fünfmal mit Doppeltipp aussteigen, wieder einsteigen und mit der Stoppuhr die Sekunden bis zur Anfahrt messen.",
       "drehplan": [
-        "Karte öffnen, Steuerkreuz rechts drücken und im Index die aktuelle Story-Mission als Ziel setzen, Zeit stoppen.",
-        "Dasselbe Ziel per Hand auf der Karte suchen und markieren, Zeit stoppen.",
-        "In der freien Welt Steuerkreuz unten halten, einen Marker in der Nähe anvisieren und den rechten Stick drücken, Zeit stoppen.",
-        "Alle drei Zeiten nebeneinander einblenden."
+        "Ein Auto an einer ruhigen Straße parken und eine Markierung zum Losfahren festlegen",
+        "Fünfmal normal aussteigen, einsteigen und die Zeit bis zur Markierung stoppen",
+        "Fünfmal mit Doppeltipp auf Dreieck oder Y aussteigen und gleich messen",
+        "Durchschnittszeiten nebeneinander einblenden"
       ],
       "kategorie": "Spieler-Hilfe",
       "potenzial": "mittel",
-      "quelle": {"titel": "Gaming News on December 3, 2026: Every Story as It Happened", "url": "https://gamingroute.com/gaming-news-today-december-3-2026/"}
+      "quelle": {"titel": "15 things GTA 6 doesn't tell you can do with your car", "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"}
     }
   ],
   "sonntag": [0, 2]
