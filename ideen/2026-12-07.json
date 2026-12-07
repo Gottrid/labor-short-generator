@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-07",
+  "trend": "Ein MrBeast-Video, in dem ein Kandidat 166.328 Dollar Spielgeld verliert, weil er 43 Sekunden vor Schluss bei sechs Sternen stirbt, macht die Runde, während Spieler über den Nutzen des Duschens streiten und auf den von Rockstar unbestätigten Patch am 7. Dezember warten.",
+  "ideen": [
+    {
+      "titel": "Überlebst du 43 Sekunden bei *sechs* Sternen?",
+      "warum": "Im MrBeast-Video vom 5. Dezember verlor Darius sein ganzes Preisgeld, weil er bei sechs Sternen 43 Sekunden vor Ablauf starb.",
+      "aufbau": "Drei Versuche bei sechs Fahndungssternen, gemessen wird die Überlebenszeit in Sekunden mit der Stoppuhr am Handy.",
+      "drehplan": [
+        "Stoppuhr am Handy neben dem Fernseher mitfilmen",
+        "Fahndungslevel auf sechs Sterne bringen und Stoppuhr starten",
+        "Dreimal mit anderer Taktik flüchten (Auto, zu Fuß, Wasser) und Zeit notieren",
+        "Beste Zeit gegen die 43 Sekunden stellen und Stempel setzen"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "MrBeast Contestant Misses $166K GTA 6 Challenge Prize by 43 Seconds", "url": "https://vgtimes.com/gaming-news/176959-mrbeast-contestant-misses-166k-gta-6-challenge-prize-by-43-seconds.html"}
+    },
+    {
+      "titel": "Bringt *Duschen* in GTA 6 überhaupt etwas?",
+      "warum": "Spieler streiten gerade, ob Duschen Fokus bringt oder Begleiter-Kommentare verhindert, und der Patch vom 30. November behob Dauerschwitzen.",
+      "aufbau": "Gemessen wird der Fokus-Balken vor und nach dem Duschen und ob Schweiß nach Sprint auch durch Kleiderwechsel verschwindet.",
+      "drehplan": [
+        "Fokus-Balken im Unterschlupf abfilmen",
+        "Zwei Minuten sprinten, bis die Figur sichtbar verschwitzt ist",
+        "Erst nur Kleidung wechseln, dann duschen und jeweils Schweiß und Fokus prüfen",
+        "Vorher-Nachher als Split-Screen schneiden"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Does Showering Do Anything in GTA 6? Players Disagree", "url": "https://www.gamebrief.net/gta-6/gta-6-showering-hygiene-does-it-matter"}
+    },
+    {
+      "titel": "Kannst du Missionen in GTA 6 *wiederholen*?",
+      "warum": "Laut Trophäen-Trackern haben knapp 90 Prozent Kapitel 4 nicht beendet, und abgeschlossene Missionen lassen sich nicht erneut spielen.",
+      "aufbau": "Geprüft wird, ob das Menü eine Wiederholung erlaubt und wie schnell der Umweg über einen manuellen Speicherstand funktioniert.",
+      "drehplan": [
+        "Pausenmenü und Karte nach einer Wiederholungsoption durchsuchen",
+        "Vor einer Mission manuell in einem eigenen Slot speichern",
+        "Mission starten, dann den Slot laden und die Ladezeit stoppen",
+        "Ergebnis als Kurz-Anleitung mit Tasteneinblendung zeigen"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {"titel": "Two Weeks In, Almost 90% of Tracked GTA 6 Players Haven't Reached the Final Chapter", "url": "https://vgtimes.com/gaming-news/176910-nearly-90-of-tracked-gta-6-players-havent-finished-chapter-four.html"}
+    },
+    {
+      "titel": "Räumt die *Polizei* ein Bandenlager für dich?",
+      "warum": "Spieler berichten seit dem 6. Dezember, dass sie Bandenlager ohne eigenen Schuss räumen, indem sie mit C4 die Polizei hinlocken.",
+      "aufbau": "Getestet wird, ob die Polizei nach dem Anlocken das Lager übernimmt, gemessen werden Zeit bis zum Eintreffen und eigene abgegebene Schüsse.",
+      "drehplan": [
+        "Ein Bandenlager auf der Karte ansteuern und aus sicherer Entfernung filmen",
+        "Mit C4 abseits des Lagers die Polizei alarmieren und Stoppuhr starten",
+        "Aus der Deckung beobachten, ohne selbst zu schießen",
+        "Zeit bis zum geräumten Lager notieren und Stempel setzen"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6 players can clear gang camps by luring police with C4", "url": "https://vgtimes.com/gaming-news/176954-gta-6-players-can-clear-gang-camps-by-luring-police-with-c4.html"}
+    },
+    {
+      "titel": "Kann sich Jason in GTA 6 *hinlegen*?",
+      "warum": "Rockstar bestätigte, dass Hinlegen geplant war und gestrichen wurde, und ein PC-Modder hat es gerade zurückgebracht.",
+      "aufbau": "Auf der Konsole werden alle naheliegenden Tasten zum Hinlegen probiert und Ducken als Ersatz in Tempo und Sichtbarkeit verglichen.",
+      "drehplan": [
+        "Alle Tastenkombis für Hinlegen am Controller einblenden und testen",
+        "Geduckt und aufrecht dieselbe Strecke laufen und Zeit stoppen",
+        "Prüfen, ob man sich in einem Gebüsch geduckt verstecken kann",
+        "Mit Stempel enden und fragen, ob Rockstar es nachliefern soll"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "mittel",
+      "quelle": {"titel": "GTA 6 modder restores cut prone mechanic, but weapons are out", "url": "https://vgtimes.com/gaming-news/176893-gta-6-modder-restores-cut-prone-mechanic-but-weapons-are-out.html"}
+    }
+  ],
+  "sonntag": [0, 1]
+}

@@ -1,76 +1,76 @@
 {
-  "datum": "2026-12-06",
-  "trend": "Einen Tag vor dem erwarteten Patch am 7. Dezember testen Spieler einen Outfit-Trick gegen Fahndungssterne, rätseln über mysteriöse Abbuchungen in der BuckMe-App und vermissen mietbare Hotelzimmer, während Rockstar erklärt, wie eng die Polizei-Systeme verzahnt sind.",
+  "datum": "2026-12-07",
+  "trend": "Ein MrBeast-Video, in dem ein Kandidat 166.328 Dollar Spielgeld verliert, weil er 43 Sekunden vor Schluss bei sechs Sternen stirbt, macht die Runde, während Spieler über den Nutzen des Duschens streiten und auf den von Rockstar unbestätigten Patch am 7. Dezember warten.",
   "ideen": [
     {
-      "titel": "Verlierst du die Polizei mit neuem *Outfit*?",
-      "warum": "Laut VGTimes vom 5. Dezember entdecken Spieler, dass ein schneller Kleiderwechsel nach einem Coup die Fahndung sofort beenden soll.",
-      "aufbau": "Gemessen wird, wie viele Sekunden es dauert, zwei Sterne loszuwerden – einmal ohne und einmal mit Outfitwechsel aus dem Kofferraum.",
+      "titel": "Überlebst du 43 Sekunden bei *sechs* Sternen?",
+      "warum": "Im MrBeast-Video vom 5. Dezember verlor Darius sein ganzes Preisgeld, weil er bei sechs Sternen 43 Sekunden vor Ablauf starb.",
+      "aufbau": "Drei Versuche bei sechs Fahndungssternen, gemessen wird die Überlebenszeit in Sekunden mit der Stoppuhr am Handy.",
       "drehplan": [
-        "Im Kleiderladen ein zweites Outfit kaufen und im Kofferraum des eigenen Autos ablegen.",
-        "Vor einer Streife ein Auto klauen, bis zwei Sterne erscheinen, außer Sicht fahren und die Zeit bis zum Verschwinden der Sterne stoppen.",
-        "Gleichen Ablauf wiederholen, diesmal außer Sicht anhalten, Kofferraum öffnen, umziehen und erneut stoppen.",
-        "Beide Varianten je dreimal filmen und die Durchschnittszeiten einblenden."
-      ],
-      "kategorie": "Mythen-Labor",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 Players Discover an Easy Trick to Instantly Lose Their Wanted Level", "url": "https://vgtimes.com/gaming-news/176894-gta-6-players-can-lose-police-attention-by-changing-their-outfits.html"}
-    },
-    {
-      "titel": "Wer klaut heimlich Geld aus deiner *BuckMe*-App?",
-      "warum": "Spieler finden seit dem 5. Dezember unerklärte Einträge mit „unbekannt“ in ihrer BuckMe-App und vermuten dahinter kriminelle Zahlungen.",
-      "aufbau": "Kontostand und Transaktionsliste werden vor und nach 20 Minuten Spielzeit ohne eigene Ausgaben verglichen und neue Einträge gezählt.",
-      "drehplan": [
-        "BuckMe-App öffnen, Kontostand und komplette Transaktionsliste abfilmen.",
-        "20 Minuten nur herumfahren, nichts kaufen, keine Mission starten.",
-        "App erneut öffnen, neue Einträge zählen und Beträge notieren.",
-        "Neue Einträge mit den alten „unbekannt“-Buchungen vergleichen und Fazit stempeln."
-      ],
-      "kategorie": "Mythen-Labor",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "Where Is Your Money Going in GTA 6? Players Spot Mystery Transactions in Their Banking App and Suspect Crime", "url": "https://vgtimes.com/gaming-news/176875-gta-6-players-link-unknown-buckme-transactions-to-possible-criminal-payments.html"}
-    },
-    {
-      "titel": "Meldet der *Tracker* dich, sobald du bremst?",
-      "warum": "Am 5. Dezember ging ein Trick viral, mit dem Spieler Randys Autos abliefern, ohne dass der Advanced Tracker die Polizei alarmiert, der laut Bericht beim Langsamwerden anschlägt.",
-      "aufbau": "Gemessen wird, wie viele Sekunden nach Gaswegnehmen oder Anhalten vergehen, bis der Advanced Tracker Alarm auslöst.",
-      "drehplan": [
-        "Ein wertvolles Auto mit Advanced Tracker im Einzelspieler stehlen und auf eine lange Straße fahren.",
-        "Gas loslassen und mit Stoppuhr filmen, wann der Tracker-Alarm erscheint.",
-        "Komplett anhalten und die Sekunden bis zum Alarm erneut stoppen.",
-        "Beide Tests dreimal wiederholen und die Werte vergleichen."
+        "Stoppuhr am Handy neben dem Fernseher mitfilmen",
+        "Fahndungslevel auf sechs Sterne bringen und Stoppuhr starten",
+        "Dreimal mit anderer Taktik flüchten (Auto, zu Fuß, Wasser) und Zeit notieren",
+        "Beste Zeit gegen die 43 Sekunden stellen und Stempel setzen"
       ],
       "kategorie": "Härtetest",
-      "potenzial": "hoch",
-      "quelle": {"titel": "Grand Theft Without the Chase: GTA 6 Players Found a Way to Deliver Randy's Cars Without Driving Them", "url": "https://vgtimes.com/gaming-news/176859-gta-6-exploit-lets-players-deliver-cars-to-randy-without-triggering-trackers.html"}
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "MrBeast Contestant Misses $166K GTA 6 Challenge Prize by 43 Seconds", "url": "https://vgtimes.com/gaming-news/176959-mrbeast-contestant-misses-166k-gta-6-challenge-prize-by-43-seconds.html"}
     },
     {
-      "titel": "Lässt die Polizei für dich ihre *Kontrolle* sausen?",
-      "warum": "Rockstars Stephen Donkin nannte am 5. Dezember als Beispiel für vernetzte Systeme eine Polizeikontrolle, bei der der Spieler davor ein Vergehen begeht.",
-      "aufbau": "Getestet wird, ob ein Polizist bei einer laufenden NPC-Kontrolle zu dir wechselt, wenn du daneben ein kleines Vergehen begehst, und wie schnell er reagiert.",
+      "titel": "Bringt *Duschen* in GTA 6 überhaupt etwas?",
+      "warum": "Spieler streiten gerade, ob Duschen Fokus bringt oder Begleiter-Kommentare verhindert, und der Patch vom 30. November behob Dauerschwitzen.",
+      "aufbau": "Gemessen wird der Fokus-Balken vor und nach dem Duschen und ob Schweiß nach Sprint auch durch Kleiderwechsel verschwindet.",
       "drehplan": [
-        "Einer Streife bis zu 15 Minuten folgen, bis sie einen NPC kontrolliert.",
-        "Direkt daneben ein geparktes Auto anrempeln und die Reaktionszeit stoppen.",
-        "Filmen, wem der Polizist folgt und was der kontrollierte NPC tut.",
-        "Wenn möglich bei einer zweiten Kontrolle wiederholen."
+        "Fokus-Balken im Unterschlupf abfilmen",
+        "Zwei Minuten sprinten, bis die Figur sichtbar verschwitzt ist",
+        "Erst nur Kleidung wechseln, dann duschen und jeweils Schweiß und Fokus prüfen",
+        "Vorher-Nachher als Split-Screen schneiden"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Does Showering Do Anything in GTA 6? Players Disagree", "url": "https://www.gamebrief.net/gta-6/gta-6-showering-hygiene-does-it-matter"}
+    },
+    {
+      "titel": "Kannst du Missionen in GTA 6 *wiederholen*?",
+      "warum": "Laut Trophäen-Trackern haben knapp 90 Prozent Kapitel 4 nicht beendet, und abgeschlossene Missionen lassen sich nicht erneut spielen.",
+      "aufbau": "Geprüft wird, ob das Menü eine Wiederholung erlaubt und wie schnell der Umweg über einen manuellen Speicherstand funktioniert.",
+      "drehplan": [
+        "Pausenmenü und Karte nach einer Wiederholungsoption durchsuchen",
+        "Vor einer Mission manuell in einem eigenen Slot speichern",
+        "Mission starten, dann den Slot laden und die Ladezeit stoppen",
+        "Ergebnis als Kurz-Anleitung mit Tasteneinblendung zeigen"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {"titel": "Two Weeks In, Almost 90% of Tracked GTA 6 Players Haven't Reached the Final Chapter", "url": "https://vgtimes.com/gaming-news/176910-nearly-90-of-tracked-gta-6-players-havent-finished-chapter-four.html"}
+    },
+    {
+      "titel": "Räumt die *Polizei* ein Bandenlager für dich?",
+      "warum": "Spieler berichten seit dem 6. Dezember, dass sie Bandenlager ohne eigenen Schuss räumen, indem sie mit C4 die Polizei hinlocken.",
+      "aufbau": "Getestet wird, ob die Polizei nach dem Anlocken das Lager übernimmt, gemessen werden Zeit bis zum Eintreffen und eigene abgegebene Schüsse.",
+      "drehplan": [
+        "Ein Bandenlager auf der Karte ansteuern und aus sicherer Entfernung filmen",
+        "Mit C4 abseits des Lagers die Polizei alarmieren und Stoppuhr starten",
+        "Aus der Deckung beobachten, ohne selbst zu schießen",
+        "Zeit bis zum geräumten Lager notieren und Stempel setzen"
       ],
       "kategorie": "Systeme erklärt",
       "potenzial": "hoch",
-      "quelle": {"titel": "Rockstar's Stephen Donkin: GTA VI's systems are so interconnected that no fix was ever a single change", "url": "https://vicecitydb.org/news/2026-12-05-donkin-interconnected-systems-cop-stop-and-search"}
+      "quelle": {"titel": "GTA 6 players can clear gang camps by luring police with C4", "url": "https://vgtimes.com/gaming-news/176954-gta-6-players-can-clear-gang-camps-by-luring-police-with-c4.html"}
     },
     {
-      "titel": "Wo kannst du in Leonida überhaupt *schlafen*?",
-      "warum": "Spieler beschweren sich seit dem 5. Dezember, dass man in GTA 6 keine Hotel- oder Motelzimmer mieten kann, um zu schlafen oder Zeit zu überspringen.",
-      "aufbau": "Getestet wird, ob sich an einem Hotel ein Zimmer nutzen lässt, und gemessen, wie viele Echtzeit-Sekunden ein Schlaf im eigenen Unterschlupf dauert und wie viele Spielstunden er überspringt.",
+      "titel": "Kann sich Jason in GTA 6 *hinlegen*?",
+      "warum": "Rockstar bestätigte, dass Hinlegen geplant war und gestrichen wurde, und ein PC-Modder hat es gerade zurückgebracht.",
+      "aufbau": "Auf der Konsole werden alle naheliegenden Tasten zum Hinlegen probiert und Ducken als Ersatz in Tempo und Sichtbarkeit verglichen.",
       "drehplan": [
-        "Ein Motel ansteuern und alle Interaktionen am Eingang und an der Rezeption ausprobieren.",
-        "Zum Unterschlupf fahren und die Spieluhr vor dem Schlafen abfilmen.",
-        "Schlafen und mit Stoppuhr die Echtzeit bis zum Aufwachen messen.",
-        "Spieluhr nach dem Aufwachen filmen und die übersprungenen Stunden einblenden."
+        "Alle Tastenkombis für Hinlegen am Controller einblenden und testen",
+        "Geduckt und aufrecht dieselbe Strecke laufen und Zeit stoppen",
+        "Prüfen, ob man sich in einem Gebüsch geduckt verstecken kann",
+        "Mit Stempel enden und fragen, ob Rockstar es nachliefern soll"
       ],
-      "kategorie": "Spieler-Hilfe",
+      "kategorie": "Mythen-Labor",
       "potenzial": "mittel",
-      "quelle": {"titel": "GTA 6 Players Complain About Not Being Able to Rent Hotel Rooms", "url": "https://vgtimes.com/gaming-news/176880-gta-6-players-say-missing-hotel-rooms-are-a-step-back-from-red-dead-redemption-2.html"}
+      "quelle": {"titel": "GTA 6 modder restores cut prone mechanic, but weapons are out", "url": "https://vgtimes.com/gaming-news/176893-gta-6-modder-restores-cut-prone-mechanic-but-weapons-are-out.html"}
     }
   ],
   "sonntag": [0, 1]
