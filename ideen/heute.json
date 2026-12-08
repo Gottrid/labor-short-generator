@@ -1,77 +1,95 @@
 {
-  "datum": "2026-12-07",
-  "trend": "Ein MrBeast-Video, in dem ein Kandidat 166.328 Dollar Spielgeld verliert, weil er 43 Sekunden vor Schluss bei sechs Sternen stirbt, macht die Runde, während Spieler über den Nutzen des Duschens streiten und auf den von Rockstar unbestätigten Patch am 7. Dezember warten.",
+  "datum": "2026-12-08",
+  "trend": "Während Rockstar den gemunkelten Patch zum 7. Dezember nie bestätigt hat, jagen Spieler neue Geheimnisse: einen ablassbaren Stausee mit verstecktem Autowrack, eine Liberty-City-Postkarte als angeblichen GTA-7-Hinweis und eine verzerrte Wegbeschreibung in einem Radio-Song.",
   "ideen": [
     {
-      "titel": "Überlebst du 43 Sekunden bei *sechs* Sternen?",
-      "warum": "Im MrBeast-Video vom 5. Dezember verlor Darius sein ganzes Preisgeld, weil er bei sechs Sternen 43 Sekunden vor Ablauf starb.",
-      "aufbau": "Drei Versuche bei sechs Fahndungssternen, gemessen wird die Überlebenszeit in Sekunden mit der Stoppuhr am Handy.",
+      "titel": "Verrät diese *Postkarte* schon den Schauplatz von GTA 7?",
+      "warum": "Seit dem 6. Dezember rätseln Spieler, ob eine Liberty-City-Postkarte in Fach 7 (Nummer 107) hinter der Motel-Rezeption aus Kapitel 2 auf den Schauplatz von GTA 7 hindeutet, was Rockstar nicht angekündigt hat.",
+      "aufbau": "Gezählt wird, wie viele Fächer hinter der Motel-Rezeption Postkarten enthalten und welche Orte sie zeigen, um zu prüfen, ob die Liberty-City-Karte in Fach 7 wirklich eine Ausnahme ist.",
       "drehplan": [
-        "Stoppuhr am Handy neben dem Fernseher mitfilmen",
-        "Fahndungslevel auf sechs Sterne bringen und Stoppuhr starten",
-        "Dreimal mit anderer Taktik flüchten (Auto, zu Fuß, Wasser) und Zeit notieren",
-        "Beste Zeit gegen die 43 Sekunden stellen und Stempel setzen"
-      ],
-      "kategorie": "Härtetest",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "MrBeast Contestant Misses $166K GTA 6 Challenge Prize by 43 Seconds", "url": "https://vgtimes.com/gaming-news/176959-mrbeast-contestant-misses-166k-gta-6-challenge-prize-by-43-seconds.html"}
-    },
-    {
-      "titel": "Bringt *Duschen* in GTA 6 überhaupt etwas?",
-      "warum": "Spieler streiten gerade, ob Duschen Fokus bringt oder Begleiter-Kommentare verhindert, und der Patch vom 30. November behob Dauerschwitzen.",
-      "aufbau": "Gemessen wird der Fokus-Balken vor und nach dem Duschen und ob Schweiß nach Sprint auch durch Kleiderwechsel verschwindet.",
-      "drehplan": [
-        "Fokus-Balken im Unterschlupf abfilmen",
-        "Zwei Minuten sprinten, bis die Figur sichtbar verschwitzt ist",
-        "Erst nur Kleidung wechseln, dann duschen und jeweils Schweiß und Fokus prüfen",
-        "Vorher-Nachher als Split-Screen schneiden"
+        "Zum Motel aus Kapitel 2 fahren und hinter die Rezeption gehen.",
+        "Fach 7 mit der Nummer 107 heranzoomen und die Liberty-City-Postkarte filmen.",
+        "Alle übrigen Fächer nacheinander abfilmen und mitzählen, welche Orte die Postkarten zeigen.",
+        "Im Foto-Modus eine Nahaufnahme der Liberty-City-Karte für den Stempel machen."
       ],
       "kategorie": "Mythen-Labor",
       "potenzial": "sehr hoch",
-      "quelle": {"titel": "Does Showering Do Anything in GTA 6? Players Disagree", "url": "https://www.gamebrief.net/gta-6/gta-6-showering-hygiene-does-it-matter"}
+      "quelle": {
+        "titel": "GTA 6 news: everything this week (updated daily)",
+        "url": "https://thegta6map.com/articles/gta-6-news"
+      }
     },
     {
-      "titel": "Kannst du Missionen in GTA 6 *wiederholen*?",
-      "warum": "Laut Trophäen-Trackern haben knapp 90 Prozent Kapitel 4 nicht beendet, und abgeschlossene Missionen lassen sich nicht erneut spielen.",
-      "aufbau": "Geprüft wird, ob das Menü eine Wiederholung erlaubt und wie schnell der Umweg über einen manuellen Speicherstand funktioniert.",
+      "titel": "Kannst du den *Stausee* in GTA 6 leeren?",
+      "warum": "Am 7. Dezember wurde bekannt, dass sich der Kalaga-Stausee über ein verstecktes Steuerpult am Dawson Dam ablassen lässt und in seiner Südwestecke ein Autowrack mit einer Patriarch-DRX-Pistole und einem Hut liegt.",
+      "aufbau": "Gemessen werden die Sekunden, die man tauchend bis zum Wrack in der Südwestecke braucht, und wie weit der Pegel einen Spieltag nach dem Umstellen auf Low gesunken ist (laut Quelle dauert die volle Leerung 5 bis 7 Spieltage).",
       "drehplan": [
-        "Pausenmenü und Karte nach einer Wiederholungsoption durchsuchen",
-        "Vor einer Mission manuell in einem eigenen Slot speichern",
-        "Mission starten, dann den Slot laden und die Ladezeit stoppen",
-        "Ergebnis als Kurz-Anleitung mit Tasteneinblendung zeigen"
-      ],
-      "kategorie": "Spieler-Hilfe",
-      "potenzial": "hoch",
-      "quelle": {"titel": "Two Weeks In, Almost 90% of Tracked GTA 6 Players Haven't Reached the Final Chapter", "url": "https://vgtimes.com/gaming-news/176910-nearly-90-of-tracked-gta-6-players-havent-finished-chapter-four.html"}
-    },
-    {
-      "titel": "Räumt die *Polizei* ein Bandenlager für dich?",
-      "warum": "Spieler berichten seit dem 6. Dezember, dass sie Bandenlager ohne eigenen Schuss räumen, indem sie mit C4 die Polizei hinlocken.",
-      "aufbau": "Getestet wird, ob die Polizei nach dem Anlocken das Lager übernimmt, gemessen werden Zeit bis zum Eintreffen und eigene abgegebene Schüsse.",
-      "drehplan": [
-        "Ein Bandenlager auf der Karte ansteuern und aus sicherer Entfernung filmen",
-        "Mit C4 abseits des Lagers die Polizei alarmieren und Stoppuhr starten",
-        "Aus der Deckung beobachten, ohne selbst zu schießen",
-        "Zeit bis zum geräumten Lager notieren und Stempel setzen"
+        "Zum verschlossenen Gebäude neben dem Dawson Dam fahren und den Weg über die Dachluke filmen.",
+        "Vor dem Ablassen in die Südwestecke des Stausees tauchen und mit der Handy-Stoppuhr die Sekunden bis zum Wrack messen.",
+        "Am Steuerpult den Wasserstand auf Low stellen und die Zwischensequenz aufnehmen.",
+        "Einen Spieltag später denselben Uferpunkt erneut filmen und den Pegel vergleichen."
       ],
       "kategorie": "Systeme erklärt",
-      "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6 players can clear gang camps by luring police with C4", "url": "https://vgtimes.com/gaming-news/176954-gta-6-players-can-clear-gang-camps-by-luring-police-with-c4.html"}
+      "potenzial": "sehr hoch",
+      "quelle": {
+        "titel": "GTA 6 Players Can Drain a Reservoir and Find a Hidden Pistol",
+        "url": "https://vgtimes.com/gaming-news/177088-gta-6-players-can-drain-a-reservoir-and-find-a-hidden-pistol.html"
+      }
     },
     {
-      "titel": "Kann sich Jason in GTA 6 *hinlegen*?",
-      "warum": "Rockstar bestätigte, dass Hinlegen geplant war und gestrichen wurde, und ein PC-Modder hat es gerade zurückgebracht.",
-      "aufbau": "Auf der Konsole werden alle naheliegenden Tasten zum Hinlegen probiert und Ducken als Ersatz in Tempo und Sichtbarkeit verglichen.",
+      "titel": "Führt dich ein *Radio-Song* zu einer geheimen Stadt?",
+      "warum": "Seit dem 7. Dezember teilen Spieler eine verzerrte Stimme am Ende von „Rhythm of the Night“ auf CircoLoco Records Radio, die angeblich durch den Sumpf am Kartenrand zu einer Stadt führt, die es nicht geben dürfte, während ein IGN-Journalist dort nach über 100 Stunden nichts fand.",
+      "aufbau": "Getestet wird, ob die Wegbeschreibung aus dem Song zu etwas führt: gemessen wird, nach wie vielen Sekunden Fahrt durch den Sumpf das Radiosignal abreißt, und gezählt, ob in 15 Minuten Suche eine unbekannte Straße, Stadt oder ein brennender Leuchtturm auftaucht.",
       "drehplan": [
-        "Alle Tastenkombis für Hinlegen am Controller einblenden und testen",
-        "Geduckt und aufrecht dieselbe Strecke laufen und Zeit stoppen",
-        "Prüfen, ob man sich in einem Gebüsch geduckt verstecken kann",
-        "Mit Stempel enden und fragen, ob Rockstar es nachliefern soll"
+        "Im Auto CircoLoco Records Radio einschalten und das Ende von „Rhythm of the Night“ aufnehmen, falls es läuft.",
+        "Zum Sumpf am Kartenrand fahren und an kaputten Straßenschildern vorbei weiterfahren.",
+        "Mit der Handy-Stoppuhr messen, wann das Radiosignal abreißt, und die Stelle auf der Karte markieren.",
+        "15 Minuten weitersuchen und alles filmen, was nach Straße, Stadt oder Leuchtturm aussieht."
       ],
       "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "Players Extract Suspected Swamp Clues from New GTA 6 Radio Song",
+        "url": "https://en.3dmgame.com/news/12901"
+      }
+    },
+    {
+      "titel": "Repariert sich das *Christine*-Auto in GTA 6 selbst?",
+      "warum": "Spieler feiern einen kirschroten Wagen mit roten Scheinwerfern und dem Kennzeichen P05 ESD in einer Farmgarage, der laut Quelle eine Anspielung auf Stephen Kings Horrorauto Christine ist, das sich im Film selbst repariert.",
+      "aufbau": "Nach drei Aufprallen im gleichen Tempo werden die sichtbaren Schäden gezählt und nach 60 Sekunden Warten sowie nach Aussteigen und Zurückkehren erneut verglichen, um zu prüfen, ob das Auto wie im Film heilt.",
+      "drehplan": [
+        "Zur kleinen Garage gegenüber dem Farmhaus in North Leonard County fahren und das Auto samt Kennzeichen filmen.",
+        "Dreimal im gleichen Tempo gegen dieselbe Wand fahren und die Schäden von außen abfilmen.",
+        "60 Sekunden mit der Handy-Stoppuhr warten und die Schäden aus derselben Perspektive erneut filmen.",
+        "Aussteigen, außer Sichtweite gehen, zurückkehren und ein letztes Mal vergleichen."
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {
+        "titel": "'GTA VI' Hides a 'Christine' Easter Egg, and the License Plate Gives It Away",
+        "url": "https://www.dreadcentral.com/gaming/599646/gta-vi-christine-car-easter-egg/"
+      }
+    },
+    {
+      "titel": "Öffnet der Schuppen am *Wachturm* nur nachts?",
+      "warum": "Das ungelöste Gliding-Man-Rätsel rund um die Wachtürme am Mount Kalaga beschäftigt die Community, und ein Guide rät, den Schuppen-Code nachts einzugeben, weil das Tastenfeld tagsüber nicht reagiert habe.",
+      "aufbau": "Gemessen werden die Minuten vom Fuß des Stone-Hills-Wachturms bis zum geöffneten Schuppen mit dem Code 6985 vom Zettel oben, und getestet wird, ob das Tastenfeld tagsüber oder erst nachts reagiert.",
+      "drehplan": [
+        "Zum Stone Hills Watchtower westlich des Mount Kalaga fahren und unten die Handy-Stoppuhr starten.",
+        "Den Turm hochsteigen und den Zettel mit dem Code filmen.",
+        "Tagsüber am Schuppen den Code 6985 versuchen, dann bis zur Nacht warten und erneut probieren.",
+        "Das blaue Logbuch im Schuppen öffnen und die Gliding-Man-Zeichnungen filmen."
+      ],
+      "kategorie": "Spieler-Hilfe",
       "potenzial": "mittel",
-      "quelle": {"titel": "GTA 6 modder restores cut prone mechanic, but weapons are out", "url": "https://vgtimes.com/gaming-news/176893-gta-6-modder-restores-cut-prone-mechanic-but-weapons-are-out.html"}
+      "quelle": {
+        "titel": "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far",
+        "url": "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
+      }
     }
   ],
-  "sonntag": [0, 1]
+  "sonntag": [
+    0,
+    1
+  ]
 }
