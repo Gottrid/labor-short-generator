@@ -1,95 +1,76 @@
 {
-  "datum": "2026-12-08",
-  "trend": "Während Rockstar den gemunkelten Patch zum 7. Dezember nie bestätigt hat, jagen Spieler neue Geheimnisse: einen ablassbaren Stausee mit verstecktem Autowrack, eine Liberty-City-Postkarte als angeblichen GTA-7-Hinweis und eine verzerrte Wegbeschreibung in einem Radio-Song.",
+  "datum": "2026-12-09",
+  "trend": "Das Update 1.003.001 vom 8. Dezember repariert drei hängende Story-Missionen und falsch vergebene Fahndungsstufen, doch viele Spieler warten weiter vergeblich auf Regen, während ein Futo-Salto mit fast 14 Millionen Aufrufen und ein einstündiger Highway-Stau die Runde machen.",
   "ideen": [
     {
-      "titel": "Verrät diese *Postkarte* schon den Schauplatz von GTA 7?",
-      "warum": "Seit dem 6. Dezember rätseln Spieler, ob eine Liberty-City-Postkarte in Fach 7 (Nummer 107) hinter der Motel-Rezeption aus Kapitel 2 auf den Schauplatz von GTA 7 hindeutet, was Rockstar nicht angekündigt hat.",
-      "aufbau": "Gezählt wird, wie viele Fächer hinter der Motel-Rezeption Postkarten enthalten und welche Orte sie zeigen, um zu prüfen, ob die Liberty-City-Karte in Fach 7 wirklich eine Ausnahme ist.",
+      "titel": "Überlebt dein *Futo* den Salto in der Haarnadelkurve?",
+      "warum": "Der Clip eines japanischen Spielers, dessen Karin Futo im Mount Kalaga National Park beim Driften kippt, durch die Luft wirbelt und auf den Rädern weiterfährt, hat laut VGTimes mehr als 13,9 Millionen Aufrufe.",
+      "aufbau": "In derselben Haarnadelkurve werden 10 Drift-Anläufe mit gleichem Tempo gefahren und gezählt, wie oft der Futo kippt und wie oft er danach wieder auf den Rädern landet.",
       "drehplan": [
-        "Zum Motel aus Kapitel 2 fahren und hinter die Rezeption gehen.",
-        "Fach 7 mit der Nummer 107 heranzoomen und die Liberty-City-Postkarte filmen.",
-        "Alle übrigen Fächer nacheinander abfilmen und mitzählen, welche Orte die Postkarten zeigen.",
-        "Im Foto-Modus eine Nahaufnahme der Liberty-City-Karte für den Stempel machen."
+        "Karin Futo (oder ein anderes Drift-Auto aus der GameRant-Liste) bei Vice Auto Customs mit dem Drift-Setup ausrüsten",
+        "Zur Haarnadelkurve im Mount Kalaga National Park nahe dem Motel aus Kapitel 2 fahren",
+        "10 Anläufe mit gleichem Tempo filmen und Kipper sowie Landungen auf den Rädern per Strichliste zählen",
+        "Den besten Versuch sofort mit der Clip-Funktion der Konsole sichern"
       ],
-      "kategorie": "Mythen-Labor",
+      "kategorie": "Physik am Limit",
       "potenzial": "sehr hoch",
-      "quelle": {
-        "titel": "GTA 6 news: everything this week (updated daily)",
-        "url": "https://thegta6map.com/articles/gta-6-news"
-      }
+      "quelle": {"titel": "GTA-6-Spieler legt mit seinem Karin Futo einen Initial-D-Drift hin, der schiefgeht und nach einem Salto in der Luft perfekt endet", "url": "https://de.vgtimes.com/gaming-news/177146-gta-6-spieler-legt-mit-seinem-karin-futo-einen-initial-d-drift-hin-der-schiefgeht-und-nach-einem-salto-in-der-luft-perfekt-endet.html"}
     },
     {
-      "titel": "Kannst du den *Stausee* in GTA 6 leeren?",
-      "warum": "Am 7. Dezember wurde bekannt, dass sich der Kalaga-Stausee über ein verstecktes Steuerpult am Dawson Dam ablassen lässt und in seiner Südwestecke ein Autowrack mit einer Patriarch-DRX-Pistole und einem Hut liegt.",
-      "aufbau": "Gemessen werden die Sekunden, die man tauchend bis zum Wrack in der Südwestecke braucht, und wie weit der Pegel einen Spieltag nach dem Umstellen auf Low gesunken ist (laut Quelle dauert die volle Leerung 5 bis 7 Spieltage).",
+      "titel": "Bringt der *Cache*-Trick endlich Regen nach Leonida?",
+      "warum": "Auch nach dem Update vom 8. Dezember beschweren sich laut VICE viele Spieler, dass es in Leonida nur Sonne gibt und sie bis Kapitel 5 keinen Regentropfen gesehen haben.",
+      "aufbau": "Gezählt wird, in wie vielen von je drei Schlaf-Durchgängen Regen oder Wolken auftauchen, einmal vor und einmal nach dem Cache-Leeren der Konsole, das laut GTA BOOM kein offizieller Rockstar-Fix ist.",
       "drehplan": [
-        "Zum verschlossenen Gebäude neben dem Dawson Dam fahren und den Weg über die Dachluke filmen.",
-        "Vor dem Ablassen in die Südwestecke des Stausees tauchen und mit der Handy-Stoppuhr die Sekunden bis zum Wrack messen.",
-        "Am Steuerpult den Wasserstand auf Low stellen und die Zwischensequenz aufnehmen.",
-        "Einen Spieltag später denselben Uferpunkt erneut filmen und den Pegel vergleichen."
+        "Im Unterschlupf speichern, dreimal schlafen und nach jedem Aufwachen den Himmel filmen",
+        "PS5 ganz ausschalten, im abgesicherten Modus nur Cache leeren und Datenbank neu aufbauen wählen, nie PS5 zurücksetzen (Xbox: komplett herunterfahren und eine Minute vom Strom trennen)",
+        "Spielstand laden, wieder dreimal schlafen und den Himmel jedes Mal filmen",
+        "Regen-Treffer vorher und nachher als Strichliste ins Bild setzen"
       ],
-      "kategorie": "Systeme erklärt",
+      "kategorie": "Spieler-Hilfe",
       "potenzial": "sehr hoch",
-      "quelle": {
-        "titel": "GTA 6 Players Can Drain a Reservoir and Find a Hidden Pistol",
-        "url": "https://vgtimes.com/gaming-news/177088-gta-6-players-can-drain-a-reservoir-and-find-a-hidden-pistol.html"
-      }
+      "quelle": {"titel": "GTA 6 Update 1.003.001 Is Live, but Players Are Still Complaining About One Major Issue", "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-is-live-but-players-are-still-complaining-about-one-major-issue/"}
     },
     {
-      "titel": "Führt dich ein *Radio-Song* zu einer geheimen Stadt?",
-      "warum": "Seit dem 7. Dezember teilen Spieler eine verzerrte Stimme am Ende von „Rhythm of the Night“ auf CircoLoco Records Radio, die angeblich durch den Sumpf am Kartenrand zu einer Stadt führt, die es nicht geben dürfte, während ein IGN-Journalist dort nach über 100 Stunden nichts fand.",
-      "aufbau": "Getestet wird, ob die Wegbeschreibung aus dem Song zu etwas führt: gemessen wird, nach wie vielen Sekunden Fahrt durch den Sumpf das Radiosignal abreißt, und gezählt, ob in 15 Minuten Suche eine unbekannte Straße, Stadt oder ein brennender Leuchtturm auftaucht.",
+      "titel": "Spielst du GTA 6 nur zu *18* Prozent selbst?",
+      "warum": "Ein Fan hat ausgezählt, dass die GTA-6-Kampagne nur zu 18,5 Prozent aus aktivem Spielen besteht, und sie damit auf den letzten Platz der 3D-GTA-Teile gesetzt.",
+      "aufbau": "Bei einer Story-Mission wird mit zwei Stoppuhren gemessen, wie viele Sekunden du wirklich steuerst und wie viele auf Zwischensequenzen, Telefonate und Ladebildschirme entfallen.",
       "drehplan": [
-        "Im Auto CircoLoco Records Radio einschalten und das Ende von „Rhythm of the Night“ aufnehmen, falls es läuft.",
-        "Zum Sumpf am Kartenrand fahren und an kaputten Straßenschildern vorbei weiterfahren.",
-        "Mit der Handy-Stoppuhr messen, wann das Radiosignal abreißt, und die Stelle auf der Karte markieren.",
-        "15 Minuten weitersuchen und alles filmen, was nach Straße, Stadt oder Leuchtturm aussieht."
+        "Die nächste offene Story-Mission starten und die Handy-Stoppuhr für die Gesamtzeit laufen lassen",
+        "Jede Zwischensequenz, jedes Telefonat und jeden Ladebildschirm mit einer zweiten Stoppuhr erfassen",
+        "Den Anteil aktiven Spielens in Prozent ausrechnen und groß gegen die 18,5 Prozent stellen"
       ],
       "kategorie": "Mythen-Labor",
       "potenzial": "hoch",
-      "quelle": {
-        "titel": "Players Extract Suspected Swamp Clues from New GTA 6 Radio Song",
-        "url": "https://en.3dmgame.com/news/12901"
-      }
+      "quelle": {"titel": "GTA 6 has just 18.5% active gameplay, per a fan's count", "url": "https://vgtimes.com/gaming-news/177155-gta-6s-story-campaign-is-only-18.5-active-gameplay-user-estimates.html"}
     },
     {
-      "titel": "Repariert sich das *Christine*-Auto in GTA 6 selbst?",
-      "warum": "Spieler feiern einen kirschroten Wagen mit roten Scheinwerfern und dem Kennzeichen P05 ESD in einer Farmgarage, der laut Quelle eine Anspielung auf Stephen Kings Horrorauto Christine ist, das sich im Film selbst repariert.",
-      "aufbau": "Nach drei Aufprallen im gleichen Tempo werden die sichtbaren Schäden gezählt und nach 60 Sekunden Warten sowie nach Aussteigen und Zurückkehren erneut verglichen, um zu prüfen, ob das Auto wie im Film heilt.",
+      "titel": "Wie lange bleiben Leonidas Autofahrer im *Stau* geduldig?",
+      "warum": "Ein Instagram-Experiment, bei dem ein Lastwagen 64 Minuten lang eine Richtung eines vierspurigen Highways blockierte, zeigt laut Notebookcheck erstaunlich gelassene NPC-Fahrer.",
+      "aufbau": "Ein langer Lastwagen blockiert 20 Minuten lang eine Highway-Richtung, gezählt werden alle 5 Minuten die Autos, die sich vorbeiquetschen, und die Hupen aus der Schlange.",
       "drehplan": [
-        "Zur kleinen Garage gegenüber dem Farmhaus in North Leonard County fahren und das Auto samt Kennzeichen filmen.",
-        "Dreimal im gleichen Tempo gegen dieselbe Wand fahren und die Schäden von außen abfilmen.",
-        "60 Sekunden mit der Handy-Stoppuhr warten und die Schäden aus derselben Perspektive erneut filmen.",
-        "Aussteigen, außer Sichtweite gehen, zurückkehren und ein letztes Mal vergleichen."
+        "Einen langen Lastwagen besorgen und quer über eine Richtung eines vierspurigen Highways stellen",
+        "Kamera auf die Schlange richten, Controller ablegen und 20 Minuten laufen lassen",
+        "Alle 5 Minuten Vorbeifahrer und Hupen notieren",
+        "Zum Schluss aussteigen und filmen, ob ein Fahrer oder die Polizei reagiert"
       ],
       "kategorie": "Härtetest",
       "potenzial": "hoch",
-      "quelle": {
-        "titel": "'GTA VI' Hides a 'Christine' Easter Egg, and the License Plate Gives It Away",
-        "url": "https://www.dreadcentral.com/gaming/599646/gta-vi-christine-car-easter-egg/"
-      }
+      "quelle": {"titel": "GTA 6's NPC drivers stay suspiciously chill as parked truck blocks a highway for over an hour", "url": "https://www.notebookcheck.net/GTA-6-s-NPC-drivers-stay-suspiciously-chill-as-parked-truck-blocks-a-highway-for-over-an-hour.1468876.0.html"}
     },
     {
-      "titel": "Öffnet der Schuppen am *Wachturm* nur nachts?",
-      "warum": "Das ungelöste Gliding-Man-Rätsel rund um die Wachtürme am Mount Kalaga beschäftigt die Community, und ein Guide rät, den Schuppen-Code nachts einzugeben, weil das Tastenfeld tagsüber nicht reagiert habe.",
-      "aufbau": "Gemessen werden die Minuten vom Fuß des Stone-Hills-Wachturms bis zum geöffneten Schuppen mit dem Code 6985 vom Zettel oben, und getestet wird, ob das Tastenfeld tagsüber oder erst nachts reagiert.",
+      "titel": "Wie viel bringt ein *Snack* für Jasons Werte?",
+      "warum": "Rockstars Rob Nelson erklärte am 8. Dezember, warum es keine Toilettenpausen gibt, während Essen, Trinken und Training laut dem Bericht Werte steigern.",
+      "aufbau": "Verglichen werden Jasons Werte per Screenshot vor und nach einem Snack, einem Getränk und einer kurzen Trainingseinheit, um zu prüfen, ob und wie stark sie sich verändern.",
       "drehplan": [
-        "Zum Stone Hills Watchtower westlich des Mount Kalaga fahren und unten die Handy-Stoppuhr starten.",
-        "Den Turm hochsteigen und den Zettel mit dem Code filmen.",
-        "Tagsüber am Schuppen den Code 6985 versuchen, dann bis zur Nacht warten und erneut probieren.",
-        "Das blaue Logbuch im Schuppen öffnen und die Gliding-Man-Zeichnungen filmen."
+        "Screenshot von Jasons aktuellen Werten machen",
+        "Etwas essen, dann etwas trinken und nach jedem Schritt neu screenshotten",
+        "Eine kurze Trainingseinheit absolvieren und erneut vergleichen",
+        "Die Unterschiede als Vorher-nachher-Balken einblenden"
       ],
-      "kategorie": "Spieler-Hilfe",
+      "kategorie": "Systeme erklärt",
       "potenzial": "mittel",
-      "quelle": {
-        "titel": "GTA 6 Gliding Man Easter Egg Explained: All Clues and Locations So Far",
-        "url": "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far"
-      }
+      "quelle": {"titel": "GTA 6 Developer Explains Why You Can't Use the Bathroom in the Game", "url": "https://vgtimes.com/gaming-news/177192-gta-6-leaves-out-bathroom-breaks-and-cashier-payments-for-being-boring.html"}
     }
   ],
-  "sonntag": [
-    0,
-    1
-  ]
+  "sonntag": [0, 1]
 }
