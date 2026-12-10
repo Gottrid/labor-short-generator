@@ -1,76 +1,77 @@
 {
-  "datum": "2026-12-09",
-  "trend": "Das Update 1.003.001 vom 8. Dezember repariert drei hängende Story-Missionen und falsch vergebene Fahndungsstufen, doch viele Spieler warten weiter vergeblich auf Regen, während ein Futo-Salto mit fast 14 Millionen Aufrufen und ein einstündiger Highway-Stau die Runde machen.",
+  "datum": "2026-12-10",
+  "trend": "Update 1.003.001 hat still und leise den Geldtaschen-Glitch gestrichen, während Spieler Kreuzungen mit zerschossenen Ampeln ins Chaos stürzen, mit kleinen Booten Frachtschiffe jagen und GTA 6 heute Abend bei The Game Awards im Finale des Player's Voice steht.",
   "ideen": [
     {
-      "titel": "Überlebt dein *Futo* den Salto in der Haarnadelkurve?",
-      "warum": "Der Clip eines japanischen Spielers, dessen Karin Futo im Mount Kalaga National Park beim Driften kippt, durch die Luft wirbelt und auf den Rädern weiterfährt, hat laut VGTimes mehr als 13,9 Millionen Aufrufe.",
-      "aufbau": "In derselben Haarnadelkurve werden 10 Drift-Anläufe mit gleichem Tempo gefahren und gezählt, wie oft der Futo kippt und wie oft er danach wieder auf den Rädern landet.",
+      "titel": "Was passiert, wenn eine Kreuzung keine *Ampel* hat?",
+      "warum": "Seit dem 8. Dezember geht ein Clip um, in dem zerschossene Ampeln eine Kreuzung in Leonida in Unfallchaos und Rückstau verwandeln.",
+      "aufbau": "Gemessen wird, wie viele Unfälle und wie viel Rückstau eine große Kreuzung in 60 Sekunden mit und ohne funktionierende Ampeln erzeugt.",
       "drehplan": [
-        "Karin Futo (oder ein anderes Drift-Auto aus der GameRant-Liste) bei Vice Auto Customs mit dem Drift-Setup ausrüsten",
-        "Zur Haarnadelkurve im Mount Kalaga National Park nahe dem Motel aus Kapitel 2 fahren",
-        "10 Anläufe mit gleichem Tempo filmen und Kipper sowie Landungen auf den Rädern per Strichliste zählen",
-        "Den besten Versuch sofort mit der Clip-Funktion der Konsole sichern"
+        "Große Kreuzung mit viel Verkehr suchen und von einem erhöhten Punkt 60 Sekunden normal filmen, Unfälle mitzählen",
+        "Alle Ampelmasten der Kreuzung ausschalten, dabei keine Fahrzeuge oder Passanten treffen",
+        "Vom selben Punkt erneut 60 Sekunden filmen und Unfälle sowie Länge des Rückstaus zählen",
+        "Nach 5 Minuten prüfen, ob sich der Verkehr von selbst wieder auflöst"
       ],
       "kategorie": "Physik am Limit",
       "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA-6-Spieler legt mit seinem Karin Futo einen Initial-D-Drift hin, der schiefgeht und nach einem Salto in der Luft perfekt endet", "url": "https://de.vgtimes.com/gaming-news/177146-gta-6-spieler-legt-mit-seinem-karin-futo-einen-initial-d-drift-hin-der-schiefgeht-und-nach-einem-salto-in-der-luft-perfekt-endet.html"}
+      "quelle": {"titel": "Shooting Out GTA 6's Traffic Lights Turns an Intersection Into Chaos", "url": "https://vgtimes.com/gaming-news/177176-shooting-out-gta-6s-traffic-lights-turns-an-intersection-into-chaos.html"}
     },
     {
-      "titel": "Bringt der *Cache*-Trick endlich Regen nach Leonida?",
-      "warum": "Auch nach dem Update vom 8. Dezember beschweren sich laut VICE viele Spieler, dass es in Leonida nur Sonne gibt und sie bis Kapitel 5 keinen Regentropfen gesehen haben.",
-      "aufbau": "Gezählt wird, in wie vielen von je drei Schlaf-Durchgängen Regen oder Wolken auftauchen, einmal vor und einmal nach dem Cache-Leeren der Konsole, das laut GTA BOOM kein offizieller Rockstar-Fix ist.",
+      "titel": "Kannst du mit einem Boot ein *Frachtschiff* entern?",
+      "warum": "Ein Reddit-Clip mit über 17.000 Upvotes zeigt ein kleines Boot längsseits eines riesigen Frachtschiffs und erklärt GTA 6 scherzhaft zum Piratenspiel.",
+      "aufbau": "Getestet wird als Mythos, ob man vom fahrenden Boot aus an Bord eines Frachtschiffs kommt, gemessen in Versuchen und Sekunden bis zum Betreten des Decks.",
       "drehplan": [
-        "Im Unterschlupf speichern, dreimal schlafen und nach jedem Aufwachen den Himmel filmen",
-        "PS5 ganz ausschalten, im abgesicherten Modus nur Cache leeren und Datenbank neu aufbauen wählen, nie PS5 zurücksetzen (Xbox: komplett herunterfahren und eine Minute vom Strom trennen)",
-        "Spielstand laden, wieder dreimal schlafen und den Himmel jedes Mal filmen",
-        "Regen-Treffer vorher und nachher als Strichliste ins Bild setzen"
-      ],
-      "kategorie": "Spieler-Hilfe",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 Update 1.003.001 Is Live, but Players Are Still Complaining About One Major Issue", "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-is-live-but-players-are-still-complaining-about-one-major-issue/"}
-    },
-    {
-      "titel": "Spielst du GTA 6 nur zu *18* Prozent selbst?",
-      "warum": "Ein Fan hat ausgezählt, dass die GTA-6-Kampagne nur zu 18,5 Prozent aus aktivem Spielen besteht, und sie damit auf den letzten Platz der 3D-GTA-Teile gesetzt.",
-      "aufbau": "Bei einer Story-Mission wird mit zwei Stoppuhren gemessen, wie viele Sekunden du wirklich steuerst und wie viele auf Zwischensequenzen, Telefonate und Ladebildschirme entfallen.",
-      "drehplan": [
-        "Die nächste offene Story-Mission starten und die Handy-Stoppuhr für die Gesamtzeit laufen lassen",
-        "Jede Zwischensequenz, jedes Telefonat und jeden Ladebildschirm mit einer zweiten Stoppuhr erfassen",
-        "Den Anteil aktiven Spielens in Prozent ausrechnen und groß gegen die 18,5 Prozent stellen"
+        "Kleines, schnelles Boot nehmen und vor der Küste ein fahrendes Frachtschiff suchen",
+        "Längsseits fahren und die Fahrt anpassen, die Annäherung filmen",
+        "Fünf Versuche, an Bord zu springen oder zu klettern, Zeit pro Versuch stoppen",
+        "Ergebnis festhalten: Deck erreicht oder nicht, und was das Schiff dabei macht"
       ],
       "kategorie": "Mythen-Labor",
-      "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6 has just 18.5% active gameplay, per a fan's count", "url": "https://vgtimes.com/gaming-news/177155-gta-6s-story-campaign-is-only-18.5-active-gameplay-user-estimates.html"}
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Has Turned Into Sea of Thieves as Players Take Up Piracy", "url": "https://vgtimes.com/gaming-news/177169-gta-6-has-turned-into-sea-of-thieves-as-players-take-up-piracy.html"}
     },
     {
-      "titel": "Wie lange bleiben Leonidas Autofahrer im *Stau* geduldig?",
-      "warum": "Ein Instagram-Experiment, bei dem ein Lastwagen 64 Minuten lang eine Richtung eines vierspurigen Highways blockierte, zeigt laut Notebookcheck erstaunlich gelassene NPC-Fahrer.",
-      "aufbau": "Ein langer Lastwagen blockiert 20 Minuten lang eine Highway-Richtung, gezählt werden alle 5 Minuten die Autos, die sich vorbeiquetschen, und die Hupen aus der Schlange.",
+      "titel": "Kriegst du dein *umgekipptes* Auto allein wieder hoch?",
+      "warum": "Ein Guide vom 9. Dezember erklärt, dass Jason und Lucia ein umgekipptes Auto per Schiebe-Animation wieder auf die Räder drücken können, was viele Spieler nicht wissen.",
+      "aufbau": "Gemessen wird, wie viele Sekunden das Aufrichten dauert, ob es bei verschiedenen Fahrzeuggrößen klappt und ob der Schaden danach bleibt.",
       "drehplan": [
-        "Einen langen Lastwagen besorgen und quer über eine Richtung eines vierspurigen Highways stellen",
-        "Kamera auf die Schlange richten, Controller ablegen und 20 Minuten laufen lassen",
-        "Alle 5 Minuten Vorbeifahrer und Hupen notieren",
-        "Zum Schluss aussteigen und filmen, ob ein Fahrer oder die Polizei reagiert"
+        "Ein Auto mit zu hohem Tempo gegen ein Hindernis fahren, bis es auf dem Dach liegt",
+        "Hineinlaufen, bis die Schiebe-Animation startet, dann Quadrat (PS5) oder X (Xbox) halten und Zeit stoppen",
+        "Dasselbe mit einem größeren Fahrzeug wiederholen und vergleichen",
+        "Bonus: ein an Land gestrandetes Boot auf dieselbe Weise ins Wasser schieben"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {"titel": "How to Flip a Car in GTA 6: Controls on PS5 and Xbox", "url": "https://gamingroute.com/gta-6-flip-car/"}
+    },
+    {
+      "titel": "Hält deine Konsole GTA 6 bei *Vollgas* durch?",
+      "warum": "Laut einem Art Director (Massive Damage) könnte schnelles Fahren GTA 6 selbst auf starken PCs auf 30 bis 40 FPS drücken, weil das Entpacken der Spieldaten Rechenleistung frisst.",
+      "aufbau": "Auf derselben Strecke wird bei Stadttempo und Höchstgeschwindigkeit gezählt, wie oft Objekte sichtbar aufploppen oder das Bild ruckelt.",
+      "drehplan": [
+        "Gerade Strecke durch die dichte Innenstadt festlegen und mit dem schnellsten verfügbaren Auto starten",
+        "Strecke einmal mit Stadttempo fahren und aufploppende Objekte und Ruckler mitzählen",
+        "Dieselbe Strecke mit Vollgas fahren und erneut zählen",
+        "Beide Fahrten in Zeitlupe nebeneinanderlegen, um die Unterschiede zu zeigen"
       ],
       "kategorie": "Härtetest",
       "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6's NPC drivers stay suspiciously chill as parked truck blocks a highway for over an hour", "url": "https://www.notebookcheck.net/GTA-6-s-NPC-drivers-stay-suspiciously-chill-as-parked-truck-blocks-a-highway-for-over-an-hour.1468876.0.html"}
+      "quelle": {"titel": "GTA 6 PC Performance: Asset Decompression Could Cap It at 30 FPS Even on High-End Hardware", "url": "https://vgtimes.com/gaming-news/177296-gta-6-could-drop-to-30-fps-on-high-end-pcs-during-fast-driving.html"}
     },
     {
-      "titel": "Wie viel bringt ein *Snack* für Jasons Werte?",
-      "warum": "Rockstars Rob Nelson erklärte am 8. Dezember, warum es keine Toilettenpausen gibt, während Essen, Trinken und Training laut dem Bericht Werte steigern.",
-      "aufbau": "Verglichen werden Jasons Werte per Screenshot vor und nach einem Snack, einem Getränk und einer kurzen Trainingseinheit, um zu prüfen, ob und wie stark sie sich verändern.",
+      "titel": "Crasht GTA 6 noch, wenn du *Tauben* triffst?",
+      "warum": "Streamer Yomo brachte GTA 6 zum Absturz, als er auf eine in der Luft eingefrorene Taube schoss, doch Automaton konnte den Fehler nach einem Patch von Ende November nicht mehr nachstellen.",
+      "aufbau": "Getestet wird, ob das Spiel nach dem aktuellen Update noch abstürzt, gezählt werden Treffer auf Vögel und Abstürze in 15 Minuten.",
       "drehplan": [
-        "Screenshot von Jasons aktuellen Werten machen",
-        "Etwas essen, dann etwas trinken und nach jedem Schritt neu screenshotten",
-        "Eine kurze Trainingseinheit absolvieren und erneut vergleichen",
-        "Die Unterschiede als Vorher-nachher-Balken einblenden"
+        "Vorher manuell speichern und einen Platz mit vielen Tauben suchen",
+        "15 Minuten lang auf fliegende Vögel zielen, Treffer und Abstürze mitzählen",
+        "Gezielt nach einem Vogel suchen, der in der Luft stehen bleibt, und diesen testen",
+        "Ergebnis mit Spielversion 1.003.001 im Bild festhalten"
       ],
-      "kategorie": "Systeme erklärt",
+      "kategorie": "Mythen-Labor",
       "potenzial": "mittel",
-      "quelle": {"titel": "GTA 6 Developer Explains Why You Can't Use the Bathroom in the Game", "url": "https://vgtimes.com/gaming-news/177192-gta-6-leaves-out-bathroom-breaks-and-cashier-payments-for-being-boring.html"}
+      "quelle": {"titel": "GTA 6 Crashed When Players Shot Birds Frozen in Midair — a Late-November Patch May Have Fixed It", "url": "https://vgtimes.com/gaming-news/177138-shooting-frozen-birds-could-crash-grand-theft-auto-6-but-a-patch-fixed-the-bug.html"}
     }
   ],
-  "sonntag": [0, 1]
+  "sonntag": [0, 2]
 }

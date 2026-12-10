@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-10",
+  "trend": "Update 1.003.001 hat still und leise den Geldtaschen-Glitch gestrichen, während Spieler Kreuzungen mit zerschossenen Ampeln ins Chaos stürzen, mit kleinen Booten Frachtschiffe jagen und GTA 6 heute Abend bei The Game Awards im Finale des Player's Voice steht.",
+  "ideen": [
+    {
+      "titel": "Was passiert, wenn eine Kreuzung keine *Ampel* hat?",
+      "warum": "Seit dem 8. Dezember geht ein Clip um, in dem zerschossene Ampeln eine Kreuzung in Leonida in Unfallchaos und Rückstau verwandeln.",
+      "aufbau": "Gemessen wird, wie viele Unfälle und wie viel Rückstau eine große Kreuzung in 60 Sekunden mit und ohne funktionierende Ampeln erzeugt.",
+      "drehplan": [
+        "Große Kreuzung mit viel Verkehr suchen und von einem erhöhten Punkt 60 Sekunden normal filmen, Unfälle mitzählen",
+        "Alle Ampelmasten der Kreuzung ausschalten, dabei keine Fahrzeuge oder Passanten treffen",
+        "Vom selben Punkt erneut 60 Sekunden filmen und Unfälle sowie Länge des Rückstaus zählen",
+        "Nach 5 Minuten prüfen, ob sich der Verkehr von selbst wieder auflöst"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Shooting Out GTA 6's Traffic Lights Turns an Intersection Into Chaos", "url": "https://vgtimes.com/gaming-news/177176-shooting-out-gta-6s-traffic-lights-turns-an-intersection-into-chaos.html"}
+    },
+    {
+      "titel": "Kannst du mit einem Boot ein *Frachtschiff* entern?",
+      "warum": "Ein Reddit-Clip mit über 17.000 Upvotes zeigt ein kleines Boot längsseits eines riesigen Frachtschiffs und erklärt GTA 6 scherzhaft zum Piratenspiel.",
+      "aufbau": "Getestet wird als Mythos, ob man vom fahrenden Boot aus an Bord eines Frachtschiffs kommt, gemessen in Versuchen und Sekunden bis zum Betreten des Decks.",
+      "drehplan": [
+        "Kleines, schnelles Boot nehmen und vor der Küste ein fahrendes Frachtschiff suchen",
+        "Längsseits fahren und die Fahrt anpassen, die Annäherung filmen",
+        "Fünf Versuche, an Bord zu springen oder zu klettern, Zeit pro Versuch stoppen",
+        "Ergebnis festhalten: Deck erreicht oder nicht, und was das Schiff dabei macht"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Has Turned Into Sea of Thieves as Players Take Up Piracy", "url": "https://vgtimes.com/gaming-news/177169-gta-6-has-turned-into-sea-of-thieves-as-players-take-up-piracy.html"}
+    },
+    {
+      "titel": "Kriegst du dein *umgekipptes* Auto allein wieder hoch?",
+      "warum": "Ein Guide vom 9. Dezember erklärt, dass Jason und Lucia ein umgekipptes Auto per Schiebe-Animation wieder auf die Räder drücken können, was viele Spieler nicht wissen.",
+      "aufbau": "Gemessen wird, wie viele Sekunden das Aufrichten dauert, ob es bei verschiedenen Fahrzeuggrößen klappt und ob der Schaden danach bleibt.",
+      "drehplan": [
+        "Ein Auto mit zu hohem Tempo gegen ein Hindernis fahren, bis es auf dem Dach liegt",
+        "Hineinlaufen, bis die Schiebe-Animation startet, dann Quadrat (PS5) oder X (Xbox) halten und Zeit stoppen",
+        "Dasselbe mit einem größeren Fahrzeug wiederholen und vergleichen",
+        "Bonus: ein an Land gestrandetes Boot auf dieselbe Weise ins Wasser schieben"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "hoch",
+      "quelle": {"titel": "How to Flip a Car in GTA 6: Controls on PS5 and Xbox", "url": "https://gamingroute.com/gta-6-flip-car/"}
+    },
+    {
+      "titel": "Hält deine Konsole GTA 6 bei *Vollgas* durch?",
+      "warum": "Laut einem Art Director (Massive Damage) könnte schnelles Fahren GTA 6 selbst auf starken PCs auf 30 bis 40 FPS drücken, weil das Entpacken der Spieldaten Rechenleistung frisst.",
+      "aufbau": "Auf derselben Strecke wird bei Stadttempo und Höchstgeschwindigkeit gezählt, wie oft Objekte sichtbar aufploppen oder das Bild ruckelt.",
+      "drehplan": [
+        "Gerade Strecke durch die dichte Innenstadt festlegen und mit dem schnellsten verfügbaren Auto starten",
+        "Strecke einmal mit Stadttempo fahren und aufploppende Objekte und Ruckler mitzählen",
+        "Dieselbe Strecke mit Vollgas fahren und erneut zählen",
+        "Beide Fahrten in Zeitlupe nebeneinanderlegen, um die Unterschiede zu zeigen"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6 PC Performance: Asset Decompression Could Cap It at 30 FPS Even on High-End Hardware", "url": "https://vgtimes.com/gaming-news/177296-gta-6-could-drop-to-30-fps-on-high-end-pcs-during-fast-driving.html"}
+    },
+    {
+      "titel": "Crasht GTA 6 noch, wenn du *Tauben* triffst?",
+      "warum": "Streamer Yomo brachte GTA 6 zum Absturz, als er auf eine in der Luft eingefrorene Taube schoss, doch Automaton konnte den Fehler nach einem Patch von Ende November nicht mehr nachstellen.",
+      "aufbau": "Getestet wird, ob das Spiel nach dem aktuellen Update noch abstürzt, gezählt werden Treffer auf Vögel und Abstürze in 15 Minuten.",
+      "drehplan": [
+        "Vorher manuell speichern und einen Platz mit vielen Tauben suchen",
+        "15 Minuten lang auf fliegende Vögel zielen, Treffer und Abstürze mitzählen",
+        "Gezielt nach einem Vogel suchen, der in der Luft stehen bleibt, und diesen testen",
+        "Ergebnis mit Spielversion 1.003.001 im Bild festhalten"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "mittel",
+      "quelle": {"titel": "GTA 6 Crashed When Players Shot Birds Frozen in Midair — a Late-November Patch May Have Fixed It", "url": "https://vgtimes.com/gaming-news/177138-shooting-frozen-birds-could-crash-grand-theft-auto-6-but-a-patch-fixed-the-bug.html"}
+    }
+  ],
+  "sonntag": [0, 2]
+}
