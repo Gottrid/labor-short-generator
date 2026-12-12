@@ -1,76 +1,76 @@
 {
-  "datum": "2026-12-11",
-  "trend": "Nach der Game-Awards-Nacht, in der Lucia-Darstellerin Manni L. Perez den Preis für die beste Darbietung holte, jagen Spieler das schnellste Auto Truffade Thrax, besuchen Jasons abgebrannten Unterschlupf aus Kapitel 1 und rätseln über ein Frachtschiff mit Liberty-City-Hinweis.",
+  "datum": "2026-12-12",
+  "trend": "Nach dem Sieg als Spiel des Jahres bei The Game Awards feiern Spieler einen Gas-Trick, mit dem Autos führerlos weiterrasen, und einen viralen Clip, in dem Jasons Football-Wurf Lucia umhaut.",
   "ideen": [
     {
-      "titel": "Ist der *Thrax* wirklich das schnellste Auto?",
-      "warum": "Video Games Chronicle hat am 10. Dezember einen Fundort-Guide veröffentlicht, der den Truffade Thrax als schnellstes Auto in GTA 6 nennt.",
-      "aufbau": "Der Thrax fährt gegen zwei andere schnelle Autos dieselbe gerade Strecke, gemessen wird die Zeit mit der Stoppuhr in drei Durchgängen.",
+      "titel": "Hängt ein *Geisterauto* die Polizei in GTA 6 ab?",
+      "warum": "Seit dem 10. Dezember geht ein Reddit-Trick viral, bei dem Gas und Bremse gehalten und zweimal Aussteigen gedrückt wird, damit das Auto ohne Fahrer weiterbeschleunigt und angeblich die Polizei ablenkt.",
+      "aufbau": "Getestet wird, ob die Polizei dem führerlosen Auto oder dem Spieler folgt, gemessen werden Strecke des Autos bis zum Crash und Sekunden bis zum Verlust der Sterne im Vergleich zur normalen Flucht.",
       "drehplan": [
-        "Thrax am Fundort aus dem VGC-Guide holen und Ankunft filmen",
-        "Lange gerade Strecke zwischen zwei Kartenmarkierungen festlegen und Start und Ziel zeigen",
-        "Je drei Läufe mit Thrax und zwei Vergleichsautos aufnehmen, Stoppuhr am Handy mitlaufen lassen",
-        "Bestzeiten nebeneinander einblenden und Stempel setzen"
-      ],
-      "kategorie": "Härtetest",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 fastest car: Truffade Thrax vehicle location", "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/"}
-    },
-    {
-      "titel": "Was überlebte in Jasons *abgebranntem* Unterschlupf?",
-      "warum": "Ein Clip, der Jasons abgebrannten Unterschlupf aus Kapitel 1 erneut besucht, hat laut VGTimes am 11. Dezember über 3 Millionen Aufrufe auf X.",
-      "aufbau": "Das Labor prüft, ob das Haus noch auf der Karte steht, zählt die erhaltenen Einrichtungsgegenstände und testet, ob der Nachbar reagiert.",
-      "drehplan": [
-        "Zum ersten Unterschlupf von Jason fahren und das Haus von außen zeigen",
-        "Durch alle erreichbaren Räume gehen und erhaltene Gegenstände laut mitzählen",
-        "Jede mögliche Interaktion vor Ort ausprobieren und Ergebnis notieren",
-        "Den Nachbarn ansprechen und seine Reaktion filmen"
-      ],
-      "kategorie": "Mythen-Labor",
-      "potenzial": "sehr hoch",
-      "quelle": {"titel": "GTA 6 Video Reveals What's Still Inside Jason's Burned Chapter 1 Safehouse", "url": "https://vgtimes.com/gaming-news/177486-gta-6-video-reveals-whats-still-inside-jasons-burned-chapter-1-safehouse.html"}
-    },
-    {
-      "titel": "Ruiniert der *Schönheitssalon* wirklich Lucias Gesicht?",
-      "warum": "Ein Reddit-Clip zeigt Lucia nach einem Besuch im Schönheitssalon mit geschwollenem Gesicht, VGTimes vermutet einen Konflikt zwischen Schadens- und Make-up-Texturen.",
-      "aufbau": "Lucia besucht fünfmal den Salon, mal unverletzt und mal nach leichtem Sturzschaden, gezählt wird, wie oft die Schwellung auftaucht.",
-      "drehplan": [
-        "Mit Lucia unverletzt in den Salon gehen, Make-up ändern und Gesicht nah zeigen",
-        "Leichten Sturzschaden holen, etwa von einer Treppe springen, und erneut in den Salon gehen",
-        "Beide Varianten je zweimal wiederholen und Treffer in einer Strichliste festhalten",
-        "Vorher-nachher-Bilder nebeneinanderstellen"
-      ],
-      "kategorie": "Physik am Limit",
-      "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6 Bug Leaves Lucia's Face Swollen After a Beauty Salon Visit", "url": "https://vgtimes.com/gaming-news/177340-lucias-swollen-face-in-grand-theft-auto-vi-may-be-a-texture-bug.html"}
-    },
-    {
-      "titel": "Bringt dich der *Zug* schneller ans Ziel?",
-      "warum": "Spieler feiern laut VGTimes vom 10. Dezember eine überraschend realistische Zugfahrt in der Ego-Perspektive von Capri quer durch Leonida.",
-      "aufbau": "Gemessen wird die Zeit von Capri bis zum nächsten Bahnhof einmal mit dem Personenzug und einmal mit dem Auto über die Straße.",
-      "drehplan": [
-        "Am Bahnhof in Capri in den Personenzug steigen und Stoppuhr starten",
-        "Fahrt in der Ego-Perspektive bis zum nächsten Halt filmen und Zeit stoppen",
-        "Dieselbe Strecke mit dem Auto fahren und ebenfalls stoppen",
-        "Beide Zeiten einblenden und Stempel setzen"
+        "Auf einer langen Geraden L2 und R2 (Xbox: LT und RT) halten, zweimal Dreieck (Y) drücken und das Auto davonfahren lassen",
+        "Mit zwei Fahndungssternen den Trick auslösen, sofort zu Fuß in eine Seitengasse und die Stoppuhr bis zum Sternverlust laufen lassen",
+        "Gleiche Fahndung ohne Trick nur zu Fuß wiederholen und die Zeit vergleichen",
+        "Je drei Durchgänge, Ergebnis als Tafel einblenden"
       ],
       "kategorie": "Spieler-Hilfe",
-      "potenzial": "hoch",
-      "quelle": {"titel": "GTA 6 Players Find a Surprisingly Realistic First-Person Train Ride", "url": "https://vgtimes.com/gaming-news/177345-gta-6-players-find-a-surprisingly-realistic-first-person-train-ride.html"}
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Many players missed it: GTA 6 button combo lets cars drive on their own (Notebookcheck)", "url": "https://www.notebookcheck.net/Many-players-missed-it-GTA-6-button-combo-lets-cars-drive-on-their-own.1473861.0.html"}
     },
     {
-      "titel": "Welche Botschaft trägt die *Platypus* im Hafen?",
-      "warum": "Im Hafen von Millport liegt laut VGTimes vom 10. Dezember das Frachtschiff Platypus IV, auf dessen Heck LIBERTY CITY und die Zahl 290428 stehen, die Fans mit dem GTA-4-Jubiläum verbinden.",
-      "aufbau": "Das Labor sucht die Platypus IV, liest alle Aufschriften am Schiff ab und prüft, ob es weitere Hinweise oder betretbare Bereiche gibt.",
+      "titel": "Wie hart wirft Jason den *Football* wirklich?",
+      "warum": "Ein Clip vom 12. Dezember, in dem Jason beim Football-Spiel Lucia mit einem einzigen Wurf umhaut, geht als Jason nutzt 2 Prozent seiner Kraft viral.",
+      "aufbau": "Getestet wird, ob maximale Wurfkraft Lucia zuverlässig umwirft, gemessen wird, wie oft sie bei 10 Würfen mit voller und 10 mit mittlerer Kraft zu Boden geht.",
       "drehplan": [
-        "Zum Hafen von Millport fahren und die Platypus IV von außen filmen",
-        "Mit dem Boot ans Heck fahren und LIBERTY CITY und 290428 nah zeigen",
-        "Rund ums Schiff nach weiteren Aufschriften oder Zugängen suchen",
-        "Fundstücke kurz auflisten und Zuschauer nach ihrer Deutung fragen"
+        "Football-Minispiel mit Lucia starten und die Kamera seitlich ausrichten",
+        "10 Würfe mit maximaler Kraft, jeden Treffer und jedes Umfallen mitzählen",
+        "10 Würfe mit mittlerer Kraft und anderem Drall zum Vergleich",
+        "Bestes Umfaller-Replay in Zeitlupe für den Stempel aufnehmen"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Clip Shows Jason Throwing a Football So Hard It Knocks Lucia Down (VGTimes)", "url": "https://vgtimes.com/gaming-news/177627-jason-uses-2-of-his-power-while-playing-football-with-lucia-in-gta-6.html"}
+    },
+    {
+      "titel": "Verrät der dunkle Bildrand wirklich Jasons *Müdigkeit*?",
+      "warum": "Auf r/GTA6 diskutieren zehntausende Spieler, ob die starke Vignette am Bildrand eine versteckte Müdigkeitsanzeige ist oder nur von Tageszeit, Tempo oder HDR abhängt.",
+      "aufbau": "Mythos zum Testen: Die Stärke des dunklen Rands wird nach dem Schlafen, nach langer Spielzeit, bei Tag und Nacht sowie bei Vollgas per Screenshot-Vergleich gemessen.",
+      "drehplan": [
+        "Im Unterschlupf schlafen und direkt danach einen Screenshot an fester Stelle machen",
+        "An derselben Stelle nachts und nach längerem Herumlaufen erneut Screenshots aufnehmen",
+        "Auf der Autobahn im Stand und bei Vollgas den Bildrand aufnehmen",
+        "Screenshots nebeneinander einblenden und den Rand bewerten"
       ],
       "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6: Controversial graphics effect sparks debate among thousands of players (Notebookcheck)", "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"}
+    },
+    {
+      "titel": "Was passiert, wenn du Lucia ins *Bad* folgst?",
+      "warum": "Am 11. Dezember zeigte ein Spieler, dass Jason Lucia noch vor dem Schließen ins Badezimmer folgen kann, dann aber nur das Licht ausgeht und keine geheime Szene kommt.",
+      "aufbau": "Getestet wird, wie oft man es durch die Tür schafft, gemessen werden die Erfolgsquote bei 10 Versuchen und die Sekunden bis das Licht wieder angeht.",
+      "drehplan": [
+        "Im Unterschlupf warten, bis Lucia ins Bad geht, und direkt hinterher sprinten",
+        "10 Versuche zählen und festhalten, wie oft Jason durch die Tür kommt",
+        "Im Dunkeln die Stoppuhr starten und die Waschbecken-Optionen ausprobieren",
+        "Lucias neues Outfit beim Herauskommen als Auflösung zeigen"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6-Spieler zeigt, was passiert, wenn man Lucia ins Badezimmer folgt (VGTimes)", "url": "https://de.vgtimes.com/gaming-news/177614-gta-6-spieler-zeigt-was-passiert-wenn-man-lucia-ins-badezimmer-folgt.html"}
+    },
+    {
+      "titel": "Lohnt sich die teure *Lackierung* in GTA 6?",
+      "warum": "Spieler haben entdeckt, dass Lack aus dem günstigen Pay n Spray blasig und weniger glänzend aussieht als aus der Tuning-Werkstatt, und streiten, ob sich der Aufpreis lohnt.",
+      "aufbau": "Zwei gleiche Autos werden im Pay n Spray und in der Tuning-Werkstatt in derselben Farbe lackiert, verglichen werden Preis, Glanz und Spiegelung im Fotomodus.",
+      "drehplan": [
+        "Zwei gleiche Autos besorgen und eines im Pay n Spray umlackieren, Preis notieren",
+        "Das zweite in der Tuning-Werkstatt in derselben Farbe lackieren, Preis notieren",
+        "Beide nebeneinander in der Sonne parken und im Fotomodus nah heranzoomen",
+        "Preisunterschied und Nahaufnahmen als Vorher-Nachher einblenden"
+      ],
+      "kategorie": "Härtetest",
       "potenzial": "mittel",
-      "quelle": {"titel": "A GTA 4 and 2028 Hint? Mysterious Ship Discovered in GTA 6", "url": "https://vgtimes.com/gaming-news/177428-a-gta-4-and-2028-hint-mysterious-ship-discovered-in-gta-6.html"}
+      "quelle": {"titel": "GTA 6 Differences Between Paint Quality For Vehicle Customization (TheGamer)", "url": "https://www.thegamer.com/gta6-grand-theft-auto-6-vehicle-paint-difference-discovery/"}
     }
   ],
   "sonntag": [0, 1]

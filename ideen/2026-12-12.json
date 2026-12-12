@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-12",
+  "trend": "Nach dem Sieg als Spiel des Jahres bei The Game Awards feiern Spieler einen Gas-Trick, mit dem Autos führerlos weiterrasen, und einen viralen Clip, in dem Jasons Football-Wurf Lucia umhaut.",
+  "ideen": [
+    {
+      "titel": "Hängt ein *Geisterauto* die Polizei in GTA 6 ab?",
+      "warum": "Seit dem 10. Dezember geht ein Reddit-Trick viral, bei dem Gas und Bremse gehalten und zweimal Aussteigen gedrückt wird, damit das Auto ohne Fahrer weiterbeschleunigt und angeblich die Polizei ablenkt.",
+      "aufbau": "Getestet wird, ob die Polizei dem führerlosen Auto oder dem Spieler folgt, gemessen werden Strecke des Autos bis zum Crash und Sekunden bis zum Verlust der Sterne im Vergleich zur normalen Flucht.",
+      "drehplan": [
+        "Auf einer langen Geraden L2 und R2 (Xbox: LT und RT) halten, zweimal Dreieck (Y) drücken und das Auto davonfahren lassen",
+        "Mit zwei Fahndungssternen den Trick auslösen, sofort zu Fuß in eine Seitengasse und die Stoppuhr bis zum Sternverlust laufen lassen",
+        "Gleiche Fahndung ohne Trick nur zu Fuß wiederholen und die Zeit vergleichen",
+        "Je drei Durchgänge, Ergebnis als Tafel einblenden"
+      ],
+      "kategorie": "Spieler-Hilfe",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "Many players missed it: GTA 6 button combo lets cars drive on their own (Notebookcheck)", "url": "https://www.notebookcheck.net/Many-players-missed-it-GTA-6-button-combo-lets-cars-drive-on-their-own.1473861.0.html"}
+    },
+    {
+      "titel": "Wie hart wirft Jason den *Football* wirklich?",
+      "warum": "Ein Clip vom 12. Dezember, in dem Jason beim Football-Spiel Lucia mit einem einzigen Wurf umhaut, geht als Jason nutzt 2 Prozent seiner Kraft viral.",
+      "aufbau": "Getestet wird, ob maximale Wurfkraft Lucia zuverlässig umwirft, gemessen wird, wie oft sie bei 10 Würfen mit voller und 10 mit mittlerer Kraft zu Boden geht.",
+      "drehplan": [
+        "Football-Minispiel mit Lucia starten und die Kamera seitlich ausrichten",
+        "10 Würfe mit maximaler Kraft, jeden Treffer und jedes Umfallen mitzählen",
+        "10 Würfe mit mittlerer Kraft und anderem Drall zum Vergleich",
+        "Bestes Umfaller-Replay in Zeitlupe für den Stempel aufnehmen"
+      ],
+      "kategorie": "Physik am Limit",
+      "potenzial": "sehr hoch",
+      "quelle": {"titel": "GTA 6 Clip Shows Jason Throwing a Football So Hard It Knocks Lucia Down (VGTimes)", "url": "https://vgtimes.com/gaming-news/177627-jason-uses-2-of-his-power-while-playing-football-with-lucia-in-gta-6.html"}
+    },
+    {
+      "titel": "Verrät der dunkle Bildrand wirklich Jasons *Müdigkeit*?",
+      "warum": "Auf r/GTA6 diskutieren zehntausende Spieler, ob die starke Vignette am Bildrand eine versteckte Müdigkeitsanzeige ist oder nur von Tageszeit, Tempo oder HDR abhängt.",
+      "aufbau": "Mythos zum Testen: Die Stärke des dunklen Rands wird nach dem Schlafen, nach langer Spielzeit, bei Tag und Nacht sowie bei Vollgas per Screenshot-Vergleich gemessen.",
+      "drehplan": [
+        "Im Unterschlupf schlafen und direkt danach einen Screenshot an fester Stelle machen",
+        "An derselben Stelle nachts und nach längerem Herumlaufen erneut Screenshots aufnehmen",
+        "Auf der Autobahn im Stand und bei Vollgas den Bildrand aufnehmen",
+        "Screenshots nebeneinander einblenden und den Rand bewerten"
+      ],
+      "kategorie": "Mythen-Labor",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6: Controversial graphics effect sparks debate among thousands of players (Notebookcheck)", "url": "https://www.notebookcheck.net/GTA-6-Controversial-graphics-effect-sparks-debate-among-thousands-of-players.1465248.0.html"}
+    },
+    {
+      "titel": "Was passiert, wenn du Lucia ins *Bad* folgst?",
+      "warum": "Am 11. Dezember zeigte ein Spieler, dass Jason Lucia noch vor dem Schließen ins Badezimmer folgen kann, dann aber nur das Licht ausgeht und keine geheime Szene kommt.",
+      "aufbau": "Getestet wird, wie oft man es durch die Tür schafft, gemessen werden die Erfolgsquote bei 10 Versuchen und die Sekunden bis das Licht wieder angeht.",
+      "drehplan": [
+        "Im Unterschlupf warten, bis Lucia ins Bad geht, und direkt hinterher sprinten",
+        "10 Versuche zählen und festhalten, wie oft Jason durch die Tür kommt",
+        "Im Dunkeln die Stoppuhr starten und die Waschbecken-Optionen ausprobieren",
+        "Lucias neues Outfit beim Herauskommen als Auflösung zeigen"
+      ],
+      "kategorie": "Systeme erklärt",
+      "potenzial": "hoch",
+      "quelle": {"titel": "GTA 6-Spieler zeigt, was passiert, wenn man Lucia ins Badezimmer folgt (VGTimes)", "url": "https://de.vgtimes.com/gaming-news/177614-gta-6-spieler-zeigt-was-passiert-wenn-man-lucia-ins-badezimmer-folgt.html"}
+    },
+    {
+      "titel": "Lohnt sich die teure *Lackierung* in GTA 6?",
+      "warum": "Spieler haben entdeckt, dass Lack aus dem günstigen Pay n Spray blasig und weniger glänzend aussieht als aus der Tuning-Werkstatt, und streiten, ob sich der Aufpreis lohnt.",
+      "aufbau": "Zwei gleiche Autos werden im Pay n Spray und in der Tuning-Werkstatt in derselben Farbe lackiert, verglichen werden Preis, Glanz und Spiegelung im Fotomodus.",
+      "drehplan": [
+        "Zwei gleiche Autos besorgen und eines im Pay n Spray umlackieren, Preis notieren",
+        "Das zweite in der Tuning-Werkstatt in derselben Farbe lackieren, Preis notieren",
+        "Beide nebeneinander in der Sonne parken und im Fotomodus nah heranzoomen",
+        "Preisunterschied und Nahaufnahmen als Vorher-Nachher einblenden"
+      ],
+      "kategorie": "Härtetest",
+      "potenzial": "mittel",
+      "quelle": {"titel": "GTA 6 Differences Between Paint Quality For Vehicle Customization (TheGamer)", "url": "https://www.thegamer.com/gta6-grand-theft-auto-6-vehicle-paint-difference-discovery/"}
+    }
+  ],
+  "sonntag": [0, 1]
+}
